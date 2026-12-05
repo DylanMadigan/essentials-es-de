@@ -7,6 +7,11 @@ screenshot. Includes List and Carousel formats.
 Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de) and
 [NSO Menu Interpreted](https://github.com/anthonycaccese/nso-menu-interpreted-es-de) by Anthony Caccese.
 
+
+[![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/archive/refs/heads/main.zip)
+
+
+
 ## Preview
 
 <p align="center">
@@ -137,3 +142,7 @@ Fonts: [Mulish](https://github.com/googlefonts/mulish) (The Mulish Project Autho
 Creative Commons [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share
 and adapt this theme with attribution, you must share your changes under the same licence, and you may
 not use it commercially. See `LICENSE.md`.
+
+## Download
+
+[![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/archive/refs/heads/main.zip)
