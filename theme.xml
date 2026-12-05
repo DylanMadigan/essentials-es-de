@@ -1,0 +1,69 @@
+<!--
+theme name:  Essentials (essentials-es-de)
+built for:   AYN Odin 2 Portal, ES-DE for Android, 16:9 1920x1080
+based on:    Art Book Next (ES-DE Edition) by Anthony Caccese
+license:     Creative Commons CC BY-NC-SA 4.0 (see LICENSE.md and CREDITS.md)
+
+Load order matters: ES-DE resolves variables when they are read, so the
+per-system data comes first, then the colour schemes, then the layouts.
+-->
+<theme>
+    <!-- 1. Per-system data: colour, years, badge anchors. Unknown systems keep _default. -->
+    <include>./systems/data/_default.xml</include>
+    <include>./systems/data/${system.theme}.xml</include>
+
+    <!-- 2. Colour schemes (artwork x system background x immersive) -->
+    <include>./core/schemes.xml</include>
+
+    <!-- 3. Shared elements: fonts and type sizes, clock, system status, help prompts -->
+    <include>./core/base.xml</include>
+
+    <!-- Navigation sounds (optional; instructions in sounds/sounds.xml). Empty by default, so ES-DE
+         plays its own built-in sounds. -->
+    <include>./sounds/sounds.xml</include>
+
+    <!-- Transitions per variant (used when Theme transitions is set to Automatic):
+         All three switch systems instantly (Focus keeps its art slide from the carousel). -->
+    <variant name="list-shotbox, list-boxmeta, list-boxonly, list-shotmeta, list-carousel,
+                   carousel-shotbox, carousel-boxmeta, carousel-boxonly, carousel-shotmeta, carousel-carousel">
+        <transitions>essentials</transitions>
+    </variant>
+    <variant name="focus-shotbox, focus-boxmeta, focus-boxonly, focus-shotmeta, focus-carousel">
+        <transitions>essentials-focus</transitions>
+    </variant>
+
+    <!-- 4. System view, by system navigation -->
+    <variant name="list-shotbox, list-boxmeta, list-boxonly, list-shotmeta, list-carousel">
+        <include>./core/sys-list.xml</include>
+    </variant>
+    <variant name="focus-shotbox, focus-boxmeta, focus-boxonly, focus-shotmeta, focus-carousel">
+        <include>./core/sys-focus.xml</include>
+    </variant>
+    <variant name="carousel-shotbox, carousel-boxmeta, carousel-boxonly, carousel-shotmeta, carousel-carousel">
+        <include>./core/sys-carousel.xml</include>
+    </variant>
+
+    <!-- 5. Game view, by game navigation -->
+    <variant name="list-shotbox, list-boxmeta, list-boxonly, list-shotmeta,
+                   focus-shotbox, focus-boxmeta, focus-boxonly, focus-shotmeta,
+                   carousel-shotbox, carousel-boxmeta, carousel-boxonly, carousel-shotmeta">
+        <include>./core/game-list-common.xml</include>
+    </variant>
+    <variant name="list-shotbox, focus-shotbox, carousel-shotbox">
+        <include>./core/game-shotbox.xml</include>
+    </variant>
+    <variant name="list-boxmeta, focus-boxmeta, carousel-boxmeta">
+        <include>./core/game-boxmeta.xml</include>
+        <include>./core/game-metarows.xml</include>
+    </variant>
+    <variant name="list-boxonly, focus-boxonly, carousel-boxonly">
+        <include>./core/game-boxonly.xml</include>
+    </variant>
+    <variant name="list-shotmeta, focus-shotmeta, carousel-shotmeta">
+        <include>./core/game-shotmeta.xml</include>
+        <include>./core/game-metarows.xml</include>
+    </variant>
+    <variant name="list-carousel, focus-carousel, carousel-carousel">
+        <include>./core/game-carousel.xml</include>
+    </variant>
+</theme>

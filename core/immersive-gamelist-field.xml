@@ -1,0 +1,19 @@
+<!-- Soft immersive background: the game screenshot (fallback title screen, then fan art),
+     zoomed 2x with linear filtering, shaded top to bottom. Opacity 0 (scheme "Off") disables it. -->
+<theme>
+    <view name="gamelist">
+        <image name="soft">
+            <origin>0.5 0.5</origin>
+            <pos>0.7 0.5</pos>
+            <cropSize>2 2</cropSize>
+            <imageType>screenshot, titlescreen, fanart</imageType>
+            <interpolation>linear</interpolation>
+            <color>${softTop}</color>
+            <colorEnd>${softBottom}</colorEnd>
+            <gradientType>vertical</gradientType>
+            <opacity>${softOpacity}</opacity>
+            <scrollFadeIn>true</scrollFadeIn>
+            <zIndex>1</zIndex>
+        </image>
+    </view>
+</theme>

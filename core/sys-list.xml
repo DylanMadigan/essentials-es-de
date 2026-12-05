@@ -1,0 +1,74 @@
+<!-- System view, List navigation: 768 px list bar + content field (888-1800 x 120-960). -->
+<theme>
+    <include>./sys-common.xml</include>
+    <view name="system">
+        <!-- System art (logo, controller or console, chosen by the colour scheme) -->
+        <image name="art">
+            <origin>0.5 0.5</origin>
+            <path>./../systems/art/${artKind}/${system.theme}.webp</path>
+            <maxSize>${artMaxSize}</maxSize>
+            <interpolation>linear</interpolation>
+            <zIndex>5</zIndex>
+        </image>
+        <!-- Unknown / custom systems: name in Bebas Neue (hidden for known systems) -->
+        <text name="nameFallback">
+            <size>0.475 0.688889</size>
+            <origin>0.5 0.5</origin>
+            <text>${system.fullName}</text>
+            <fontPath>${fontDisplay}</fontPath>
+            <fontSize>${fs145}</fontSize>
+            <lineSpacing>1</lineSpacing>
+            <letterCase>uppercase</letterCase>
+            <horizontalAlignment>center</horizontalAlignment>
+            <verticalAlignment>center</verticalAlignment>
+            <color>${white}</color>
+            <opacity>${nameTextOpacity}</opacity>
+            <zIndex>6</zIndex>
+        </text>
+        <!-- Text list (rows of 48 px from y 120, 17 rows) -->
+        <textlist name="systemlist">
+            <pos>0.0625 0.111111</pos>
+            <size>0.275 0.755556</size>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <lineSpacing>1.714286</lineSpacing>
+            <horizontalAlignment>left</horizontalAlignment>
+            <letterCase>none</letterCase>
+            <letterCaseAutoCollections>capitalize</letterCaseAutoCollections>
+            <primaryColor>${white35}</primaryColor>
+            <selectedColor>${white}</selectedColor>
+            <selectorColor>00000000</selectorColor>
+            <selectorColorEnd>00000000</selectorColorEnd>
+            <selectedBackgroundColor>00000000</selectedBackgroundColor>
+            <textHorizontalScrolling>true</textHorizontalScrolling>
+            <zIndex>50</zIndex>
+        </textlist>
+        <image name="listBar">
+            <pos>0 0</pos>
+            <size>0.4 1</size>
+            <path>${pixel}</path>
+            <color>000000FF</color>
+            <zIndex>20</zIndex>
+        </image>
+        <image name="field">
+            <pos>0.4 0</pos>
+            <size>0.6 1</size>
+        </image>
+        <image name="randomMedia">
+            <pos>0.7 0.5</pos>
+            <cropSize>0.6 1</cropSize>
+        </image>
+        <image name="art">
+            <pos>${artPosList}</pos>
+        </image>
+        <text name="nameFallback">
+            <pos>0.7 0.455556</pos>
+        </text>
+        <text name="infoYears">
+            <pos>0.7 0.844444</pos>
+        </text>
+        <text name="infoCount">
+            <pos>0.7 0.844444</pos>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,75 @@
+<!-- System view, Carousel navigation. Selected tile 528 px, others 384 px, gap 48,
+     all resting on the same floor as the game carousel (y 672), selected item at x 360.
+     Background = random game media in the chosen immersive style. -->
+<theme>
+    <include>./immersive-system.xml</include>
+    <view name="system">
+        <gameselector name="bg">
+            <selection>random</selection>
+            <gameCount>1</gameCount>
+        </gameselector>
+        <image name="tint">
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <path>${pixel}</path>
+            <color>${sysTint}</color>
+            <zIndex>0</zIndex>
+        </image>
+        <carousel name="systemCarousel">
+            <type>horizontal</type>
+            <pos>0 0.133333</pos>
+            <size>1 0.488889</size>
+            <staticImage>./../systems/${tileSet}/${artKind}/${system.theme}.webp</staticImage>
+            <imageFit>contain</imageFit>
+            <imageInterpolation>linear</imageInterpolation>
+            <itemSize>0.2 0.355556</itemSize>
+            <itemScale>1.375</itemScale>
+            <maxItemCount>4.444444</maxItemCount>
+            <selectedItemMargins>0.0375 0.0375</selectedItemMargins>
+            <horizontalOffset>-0.175</horizontalOffset>
+            <itemVerticalAlignment>bottom</itemVerticalAlignment>
+            <itemStacking>centered</itemStacking>
+            <unfocusedItemOpacity>1</unfocusedItemOpacity>
+            <itemTransitions>animate</itemTransitions>
+            <fastScrolling>true</fastScrolling>
+            <color>00000000</color>
+            <!-- Text fallback for unknown / custom systems -->
+            <fontPath>${fontDisplay}</fontPath>
+            <fontSize>0.066667</fontSize>
+            <letterCase>uppercase</letterCase>
+            <textColor>${white}</textColor>
+            <textBackgroundColor>${sysColor}${tileTextAlpha}</textBackgroundColor>
+            <textBackgroundCornerRadius>0.008333</textBackgroundCornerRadius>
+            <zIndex>50</zIndex>
+        </carousel>
+        <!-- Selected system only: name, years, game count under the focused tile -->
+        <text name="carName">
+            <pos>0.1875 0.666667</pos>
+            <size>0.5 0.044444</size>
+            <systemdata>fullname</systemdata>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs36}</fontSize>
+            <color>${white}</color>
+            <zIndex>60</zIndex>
+        </text>
+        <text name="carYears">
+            <pos>0.1875 0.711111</pos>
+            <size>0.5 0.044444</size>
+            <text>${sysYearsPlain}</text>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <color>${white}</color>
+            <opacity>${sysYearsOpacity}</opacity>
+            <zIndex>60</zIndex>
+        </text>
+        <text name="carCount">
+            <pos>${sysCountPosCarousel}</pos>
+            <size>0.5 0.044444</size>
+            <systemdata>gamecountGames</systemdata>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <color>${white}</color>
+            <zIndex>60</zIndex>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,100 @@
+<!-- Game carousel: full-screen immersive background; boxes resting on the floor at y 672
+     (same floor as the system carousel),
+     focused 528 px, others 384 px, gap 48; name, rating, date under the focused box.
+     Box fallback here is cover, then 3D box, then the game name as text (ES-DE allows
+     only two image types on a carousel). -->
+<theme>
+    <include>./immersive-gamelist-full.xml</include>
+    <view name="gamelist">
+        <image name="tint">
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <path>${pixel}</path>
+            <color>${sysTint}</color>
+            <zIndex>0</zIndex>
+        </image>
+        <carousel name="gameCarousel">
+            <type>horizontal</type>
+            <pos>0 0.133333</pos>
+            <size>1 0.488889</size>
+            <imageType>cover, 3dbox</imageType>
+            <imageFit>contain</imageFit>
+            <imageInterpolation>linear</imageInterpolation>
+            <imageCornerRadius>0.004167</imageCornerRadius>
+            <itemSize>0.2 0.355556</itemSize>
+            <itemScale>1.375</itemScale>
+            <maxItemCount>4.444444</maxItemCount>
+            <selectedItemMargins>0.0375 0.0375</selectedItemMargins>
+            <horizontalOffset>-0.175</horizontalOffset>
+            <itemVerticalAlignment>bottom</itemVerticalAlignment>
+            <itemStacking>centered</itemStacking>
+            <unfocusedItemOpacity>1</unfocusedItemOpacity>
+            <itemTransitions>animate</itemTransitions>
+            <fastScrolling>true</fastScrolling>
+            <color>00000000</color>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <textColor>${white}</textColor>
+            <textBackgroundColor>FFFFFF1A</textBackgroundColor>
+            <textBackgroundCornerRadius>0.004167</textBackgroundCornerRadius>
+            <systemNameSuffix>true</systemNameSuffix>
+            <zIndex>50</zIndex>
+        </carousel>
+        <!-- Favourite / completed marks sit just left of the game name, like the list's star,
+             so they stay put while the boxes slide. Plain glyphs, no circle. -->
+        <badges name="badges">
+            <origin>1 0.5</origin>
+            <pos>0.18125 0.688889</pos>
+            <size>0.0375 0.03</size>
+            <horizontalAlignment>right</horizontalAlignment>
+            <direction>row</direction>
+            <lines>1</lines>
+            <itemsPerLine>2</itemsPerLine>
+            <itemMargin>0.004167 -1</itemMargin>
+            <slots>favorite, completed</slots>
+            <customBadgeIcon badge="favorite">./icons/glyph-favorite.svg</customBadgeIcon>
+            <customBadgeIcon badge="completed">./icons/glyph-completed.svg</customBadgeIcon>
+            <interpolation>linear</interpolation>
+            <zIndex>60</zIndex>
+        </badges>
+        <text name="gameName">
+            <pos>0.1875 0.666667</pos>
+            <size>0.625 0.044444</size>
+            <metadata>name</metadata>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs36}</fontSize>
+            <color>${white}</color>
+            <zIndex>60</zIndex>
+        </text>
+        <rating name="rating">
+            <pos>0.1875 0.725926</pos>
+            <size>0 0.02963</size>
+            <filledPath>./icons/rating-filled.svg</filledPath>
+            <unfilledPath>./icons/rating-unfilled.svg</unfilledPath>
+            <hideIfZero>true</hideIfZero>
+            <interpolation>linear</interpolation>
+            <zIndex>60</zIndex>
+        </rating>
+        <image name="iconDate">
+            <origin>0 0.5</origin>
+            <pos>0.1875 0.777778</pos>
+            <size>0.0125 0.022222</size>
+            <path>./icons/icon-release-date.svg</path>
+            <color>${white45}</color>
+            <interpolation>linear</interpolation>
+            <metadataElement>true</metadataElement>
+            <zIndex>60</zIndex>
+        </image>
+        <datetime name="releaseDate">
+            <pos>0.2125 0.755556</pos>
+            <size>0.3 0.044444</size>
+            <metadata>releasedate</metadata>
+            <format>%Y-%m-%d</format>
+            <defaultValue>–</defaultValue>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs24}</fontSize>
+            <color>${white60}</color>
+            <zIndex>60</zIndex>
+        </datetime>
+    </view>
+</theme>

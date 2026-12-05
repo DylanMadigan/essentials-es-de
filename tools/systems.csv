@@ -1,0 +1,214 @@
+system,name,ratio,manufacturer
+3do,3DO,0.5222,Panasonic
+_default,_default,1.0,
+adam,Coleco Adam,1.0,Coleco
+ags,Adventure Game Studio,1.0,Chris Jones
+amiga,Amiga,0.75,Commodore
+amiga1200,Amiga 1200,0.75,Commodore
+amiga600,Amiga 600,0.75,Commodore
+amigacd32,Amiga CD32,1.0,Commodore
+amstradcpc,Amstrad CPC,0.75,Amstrad
+android,Google Android,1.0,Google
+androidapps,Android Apps,1.0,Google
+androidgames,Android Games,1.0,Google
+apple2,Apple II,0.75,Apple
+apple2gs,Apple IIGS,1.0,Apple
+arcade,Arcade,0.75,Various
+arcadia,Arcadia 2001,1.0,Emerson Radio
+archimedes,Acorn Archimedes,0.75,Acorn
+arduboy,Arduboy,1.0,Kevin Bates
+astrocade,Bally Astrocade,1.0,Bally
+atari2600,Atari 2600,0.75,Atari
+atari5200,Atari 5200,0.75,Atari
+atari7800,Atari 7800,0.75,Atari
+atari800,Atari 800,0.75,Atari
+atarijaguar,Atari Jaguar,0.75,Atari
+atarijaguarcd,Atari Jaguar CD,0.75,Atari
+atarilynx,Atari Lynx,0.75,Atari
+atarist,Atari ST,0.75,Atari
+atarixe,Atari XE,1.0,Atari
+atomiswave,Atomiswave,0.75,Sammy
+auto-allgames,All Games,1.0,Various
+auto-favorites,Favorites,1.0,Various
+auto-lastplayed,Last Played,1.0,Various
+bbcmicro,BBC Micro,0.75,Acorn
+c64,Commodore 64,0.75,Commodore
+cdimono1,Philips CD-i,1.0,Philips
+cdtv,CDTV,1.0,Commodore
+chailove,ChaiLove Framework,1.0,ChaiLove Team
+channelf,Fairchild Channel F,0.75,Fairchild
+coco,Tandy CoCo,1.0,Tandy Corporation
+colecovision,ColecoVision,0.75,Coleco
+completed,Completed,1.0,Various
+consolearcade,Console Arcade Games,1.0,Various
+cps,Capcom Play System,0.75,Capcom
+cps1,CPS-I,0.75,Capcom
+cps2,CPS-II,0.75,Capcom
+cps3,CPS-III,0.75,Capcom
+crvision,CreatiVision,0.75,VTech
+custom-collections,Collections,1.0,Various
+daphne,Daphne,0.75,Matt Ownby
+desktop,Desktop Shorcuts,1.0,Various
+doom,Doom,1.0,id Software
+dos,MS-DOS,0.75,Microsoft
+dragon32,Dragon 32,0.75,Dragon Data
+dreamcast,Dreamcast,1.0,Sega
+easyrpg,EasyRPG,1.0,EasyRPG Team
+electron,Acorn Electron,0.75,Acorn
+emulators,Emulators,1.0,Various
+epic,Epic Games Store,0.75,Epic
+famicom,Famicom,0.75,Nintendo
+fba,FinalBurn Alpha,0.75,FBA Team
+fbneo,FinalBurn Neo,0.75,FBA Team
+fds,Famicom Disk System,1.0,Nintendo
+flash,Adobe Flash,1.0,Macromedia
+fm7,FM-7,0.75,Fujitsu
+fmtowns,FM Towns,0.75,Fujitsu
+fpinball,Future Pinball,1.0,C. Leathley
+gamate,Gamate,0.75,Bit Corp.
+gameandwatch,Game & Watch,1.6716,Nintendo
+gamecom,Game.com,0.75,Tiger Elec.
+gamegear,Game Gear,0.75,Sega
+gb,Game Boy,1.0,Nintendo
+gba,Game Boy Advance,1.0,Nintendo
+gbah,GBA Hacks,1.0,Nintendo
+gbc,Game Boy Color,1.0,Nintendo
+gbch,GBC Hacks,1.0,Nintendo
+gbh,Game Boy Hacks,1.0,Nintendo
+gc,GameCube,0.7147,Nintendo
+genesis,Sega Genesis,0.7147,Sega
+genh,Sega Genesis Hacks,0.7147,Sega
+gmaster,Game Master,0.75,Hartung
+gx4000,GX4000,0.75,Amstrad
+intellivision,Intellivision,0.75,Mattel
+j2me,J2ME,1.0,Oracle
+kodi,Kodi,0.75,XBMC Fdn.
+laserdisc,LaserDisc Games,0.75,Various
+lcdgames,LCD Games,1.0,Various
+lowresnx,LowRes NX,1.0,Timo Kloss
+lutris,Lutris,0.75,M. Comandon
+lutro,Lutro,1.0,libretro
+macintosh,Macintosh,0.75,Apple
+mame,MAME,0.75,MAME Team
+mame-advmame,AdvanceMAME,0.75,MAME
+mark3,Mark III,0.7147,Sega
+mastersystem,Master System,0.7147,Sega
+megacd,Mega CD,1.0,Sega
+megacdjp,Mega-CD,1.0,Sega
+megadrive,Mega Drive,0.7147,Sega
+megadrivejp,Mega Drive,0.7147,Sega
+megaduck,Mega Duck,1.3333,Welback
+mess,MESS,0.75,MESS Team
+model2,Sega Model 2,0.75,Sega
+model3,Sega Model 3,0.75,Sega
+moonlight,Moonlight,0.75,CWR University
+moto,Thomson MOTO,0.75,Thomson SA
+msx,MSX,0.75,Microsoft
+msx1,MSX 1,0.75,Microsoft
+msx2,MSX 2,0.75,Microsoft
+msxturbor,MSX Turbo R,0.75,Microsoft
+mugen,M.U.G.E.N,1.0,Elecbyte
+multivision,Othello Multivision,0.75,Tsukuda Original
+n3ds,Nintendo 3DS,1.1223,Nintendo
+n64,Nintendo 64,1.3333,Nintendo
+n64dd,64DD,1.0,Nintendo
+naomi,Naomi,0.75,Sega
+naomi2,Naomi 2,0.75,Sega
+naomigd,Naomi GD-ROM,0.75,Sega
+nds,Nintendo DS,1.1223,Nintendo
+neogeo,Neo Geo,0.75,SNK
+neogeocd,Neo Geo CD,1.0,SNK
+neogeocdjp,Neo Geo CD,1.0,SNK
+nes,Nintendo,0.75,Nintendo
+nesh,Nintendo Hacks,0.75,Nintendo
+ngage,N-Gage,0.75,Nokia
+ngp,Neo Geo Pocket,0.8555,SNK
+ngpc,Neo Geo Pocket Color,0.8555,SNK
+now-playing,Now Playing,1.0,Various
+odyssey2,Odyssey²,0.75,Magnavox
+openbor,Open Beats of Rage,1.0,Senile Team
+oric,Oric,0.75,Tangerine
+palm,Palm,1.0,Palm Inc
+pc,IBM PC,0.75,IBM
+pc88,PC-88,0.75,NEC
+pc98,PC-98,0.75,NEC
+pcarcade,PC Arcade Games,0.75,Various
+pcengine,PC Engine,1.0,NEC
+pcenginecd,PC Engine CD-ROM²,1.0,NEC
+pcfx,PC-FX,0.75,NEC
+pico8,PICO-8,0.7805,Lexaloffle
+playdate,Playdate,1.3333,Panic
+plus4,Commodore Plus/4,0.75,Commodore
+pokemini,Pokémon Mini,1.0,Nintendo
+ports,Ports,0.75,Various
+ps2,PlayStation 2,0.7147,Sony
+ps3,PlayStation 3,0.7849,Sony
+ps4,PlayStation 4,0.75,Sony
+psp,PlayStation Portable,0.5893,Sony
+psvita,PlayStation Vita,0.75,Sony
+psx,PlayStation,1.1223,Sony
+pv1000,PV-1000,0.75,Casio
+quake,Quake,0.75,id Software
+samcoupe,SAM Coupé,0.75,MGT
+satellaview,Satellaview,0.6,Nintendo
+saturn,Sega Saturn,0.7073,Sega
+saturnjp,Sega Saturn,1.0,Sega
+scummvm,ScummVM,0.75,ScummVM
+scv,Super Cassette Vision,1.3333,Epoch Co.
+sega32x,Mega Drive 32X,0.6908,Sega
+sega32xjp,Super 32X,0.75,Sega
+sega32xna,Sega 32X,0.6908,Sega
+segacd,Sega CD,0.6908,Sega
+sfc,Super Famicom,0.6,Nintendo
+sg-1000,SG-1000,0.75,Sega
+sgb,Super Game Boy,1.0,Nintendo
+snes,Super Nintendo,1.3333,Nintendo
+snesh,Super Nintendo Hacks,1.3333,Nintendo
+snesna,Super Nintendo,1.3333,Nintendo
+snesnah,Super Nintendo Hacks,1.3333,Nintendo
+solarus,Solarus,1.0,Christopho
+spectravideo,Spectravideo,0.75,Spectravideo
+steam,Steam,0.6667,Valve
+stratagus,Stratagus,0.75,Stratagus Team
+stv,ST-V,0.75,Sega
+sufami,SuFami Turbo,0.6,Bandai
+supergrafx,SuperGrafx,1.0,NEC
+supervision,Supervision,0.75,Watara
+supracan,Super A'can,0.75,Funtech
+switch,Nintendo Switch,0.6176,Nintendo
+symbian,Symbian,1.0,Symbian Ltd.
+tanodragon,Tano Dragon,0.75,Dragon Data
+tg-cd,TurboGrafx-CD,1.0,NEC
+tg16,TurboGrafx-16,0.75,NEC
+ti99,TI-99/4,1.0,TI
+tic80,TIC-80,1.0,Vadim Grigoruk
+to8,Thomson TO8,0.75,Thomson SA
+tools,Tools,1.0,Various
+triforce,Triforce Arcade,0.75,Sega
+trs-80,TRS-80,0.75,Tandy Corp.
+type-x,Taito Type X,0.75,Sega
+uzebox,Uzebox,0.75,Belogic
+vectrex,Vectrex,0.75,Smith Eng.
+vic20,VIC-20,0.75,Commodore
+videopac,Videopac,0.75,Philips
+vircon32,Vircon32,1.3333,Carra
+virtualboy,Virtual Boy,1.0,Nintendo
+vpinball,Visual Pinball,1.0,Visual Pinball
+vsmile,V.Smile,0.75,VTech
+wasm4,WASM-4,1.0,Bruno Garcia
+wii,Wii,0.7147,Nintendo
+wiiu,Wii U,0.7147,Nintendo
+windows,Windows,0.75,Microsoft
+windows3x,Windows 3.X,0.75,Microsoft
+windows9x,Windows 9X,0.75,Microsoft
+wonderswan,WonderSwan,0.7143,Bandai
+wonderswancolor,WonderSwan Color,0.7143,Bandai
+x1,X1,0.75,Sharp
+x68000,X68000,0.75,Sharp
+xbox,Xbox,0.7147,Microsoft
+xbox360,Xbox 360,0.7147,Microsoft
+xboxone,Xbox One,0.7147,Microsoft
+zmachine,Z-machine,1.0,J. Berez & M. Blank
+zx81,ZX81,0.75,Sinclair
+zxnext,ZX Spectrum Next,0.75,SpecNext Ltd.
+zxspectrum,ZX Spectrum,0.75,Sinclair

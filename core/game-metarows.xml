@@ -1,0 +1,68 @@
+<!-- Metadata block for Box + Metadata and Screenshot + Metadata:
+     rating row y 720, rows at 768 / 816 / 864 (date, players, play time),
+     description 1248-1800 from y 720. -->
+<theme>
+    <view name="gamelist">
+        <rating name="rating">
+            <pos>0.4625 0.674074</pos>
+        </rating>
+        <image name="iconDate, iconPlayers, iconPlaytime">
+            <origin>0 0.5</origin>
+            <size>0.0125 0.022222</size>
+            <color>${white45}</color>
+            <interpolation>linear</interpolation>
+            <metadataElement>true</metadataElement>
+            <zIndex>40</zIndex>
+        </image>
+        <image name="iconDate">
+            <pos>0.4625 0.733333</pos>
+            <path>./icons/icon-release-date.svg</path>
+        </image>
+        <image name="iconPlayers">
+            <pos>0.4625 0.777778</pos>
+            <path>./icons/icon-players.svg</path>
+        </image>
+        <image name="iconPlaytime">
+            <pos>0.4625 0.822222</pos>
+            <path>./icons/icon-playtime.svg</path>
+        </image>
+        <datetime name="releaseDate">
+            <pos>0.4875 0.711111</pos>
+            <size>0.15 0.044444</size>
+            <metadata>releasedate</metadata>
+            <format>%Y-%m-%d</format>
+            <defaultValue>–</defaultValue>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs24}</fontSize>
+            <color>${white60}</color>
+            <zIndex>40</zIndex>
+        </datetime>
+        <text name="players, playtime">
+            <size>0.15 0.044444</size>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs24}</fontSize>
+            <color>${white60}</color>
+            <zIndex>40</zIndex>
+        </text>
+        <text name="players">
+            <pos>0.4875 0.755556</pos>
+            <metadata>players</metadata>
+            <defaultValue>–</defaultValue>
+        </text>
+        <text name="playtime">
+            <pos>0.4875 0.8</pos>
+            <metadata>playtime</metadata>
+        </text>
+        <text name="description">
+            <pos>0.65 0.666667</pos>
+            <size>0.2875 0.222222</size>
+            <metadata>description</metadata>
+            <container>true</container>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs24}</fontSize>
+            <lineSpacing>1.5</lineSpacing>
+            <color>${white85}</color>
+            <zIndex>40</zIndex>
+        </text>
+    </view>
+</theme>

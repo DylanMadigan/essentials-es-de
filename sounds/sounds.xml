@@ -1,0 +1,16 @@
+<!-- Navigation sounds for Essentials.
+     The theme ships no sounds, so ES-DE plays its own built-in ones. To use your own:
+     1. Put short .wav files in this folder (keep them short, especially scroll and systembrowse).
+     2. Uncomment the matching lines below. Any sound left commented out keeps ES-DE's default.
+     3. Restart ES-DE (or reload the theme). -->
+<theme>
+    <view name="all">
+        <!-- <sound name="systembrowse"><path>./systembrowse.wav</path></sound> -->
+        <!-- <sound name="quicksysselect"><path>./quicksysselect.wav</path></sound> -->
+        <!-- <sound name="select"><path>./select.wav</path></sound> -->
+        <!-- <sound name="back"><path>./back.wav</path></sound> -->
+        <!-- <sound name="scroll"><path>./scroll.wav</path></sound> -->
+        <!-- <sound name="favorite"><path>./favorite.wav</path></sound> -->
+        <!-- <sound name="launch"><path>./launch.wav</path></sound> -->
+    </view>
+</theme>

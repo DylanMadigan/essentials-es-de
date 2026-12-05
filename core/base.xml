@@ -1,0 +1,102 @@
+<!-- Shared by every variant: fonts, type scale, colours, clock, system status, help prompts. -->
+<theme>
+    <!-- Type scale in px / 1080. "small" is the size the layouts were designed at;
+         medium is 1.15x and large 1.3x. List rows grow with the text. -->
+    <fontSize name="small">
+        <variables>
+            <fs20>0.018519</fs20>
+            <fs24>0.022222</fs24>
+            <fs28>0.025926</fs28>
+            <fs36>0.033333</fs36>
+            <fs48>0.044444</fs48>
+            <statusHeight>0.022222</statusHeight>
+            <!-- status icons end 68 px left of the clock -->
+            <statusPos>0.939583 0.044444</statusPos>
+        </variables>
+    </fontSize>
+    <fontSize name="medium">
+        <variables>
+            <fs20>0.021296</fs20>
+            <fs24>0.025556</fs24>
+            <fs28>0.029815</fs28>
+            <fs36>0.038333</fs36>
+            <fs48>0.051111</fs48>
+            <statusHeight>0.025556</statusHeight>
+            <!-- status icons end 76 px left of the clock -->
+            <statusPos>0.935521 0.044444</statusPos>
+        </variables>
+    </fontSize>
+    <fontSize name="large">
+        <variables>
+            <fs20>0.024074</fs20>
+            <fs24>0.028889</fs24>
+            <fs28>0.033704</fs28>
+            <fs36>0.043333</fs36>
+            <fs48>0.057778</fs48>
+            <statusHeight>0.028889</statusHeight>
+            <!-- status icons end 84 px left of the clock -->
+            <statusPos>0.931458 0.044444</statusPos>
+        </variables>
+    </fontSize>
+
+    <variables>
+        <fontLight>./fonts/Mulish-Light.ttf</fontLight>
+        <fontMedium>./fonts/Mulish-Medium.ttf</fontMedium>
+        <fontSemiBold>./fonts/Mulish-SemiBold.ttf</fontSemiBold>
+        <fontDisplay>./fonts/BebasNeue-Regular.ttf</fontDisplay>
+        <pixel>./images/px.png</pixel>
+        <fs145>0.134259</fs145>
+        <!-- colours -->
+        <white>FFFFFFFF</white>
+        <white85>FFFFFFD9</white85>
+        <white60>FFFFFF99</white60>
+        <white55>FFFFFF8C</white55>
+        <white45>FFFFFF73</white45>
+        <white35>FFFFFF59</white35>
+    </variables>
+
+    <view name="system, gamelist">
+        <!-- Top-right corner, 48 px in: [status icons] [clock] -->
+        <clock name="clock">
+            <origin>1 0.5</origin>
+            <pos>0.975 0.044444</pos>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <horizontalAlignment>right</horizontalAlignment>
+            <color>${white55}</color>
+            <format>%H:%M</format>
+            <scope>shared</scope>
+        </clock>
+        <systemstatus name="status">
+            <origin>1 0.5</origin>
+            <pos>${statusPos}</pos>
+            <height>${statusHeight}</height>
+            <entries>all</entries>
+            <entrySpacing>0.008333</entrySpacing>
+            <fontPath>${fontMedium}</fontPath>
+            <textRelativeScale>0.85</textRelativeScale>
+            <color>${white55}</color>
+            <customIcon icon="icon_bluetooth">./icons/icon-bluetooth.svg</customIcon>
+            <customIcon icon="icon_wifi">./icons/icon-wifi.svg</customIcon>
+            <customIcon icon="icon_cellular">./icons/icon-cellular.svg</customIcon>
+            <customIcon icon="icon_battery_charging">./icons/icon-battery-charging.svg</customIcon>
+            <customIcon icon="icon_battery_full">./icons/icon-battery-full.svg</customIcon>
+            <customIcon icon="icon_battery_high">./icons/icon-battery-high.svg</customIcon>
+            <customIcon icon="icon_battery_medium">./icons/icon-battery-medium.svg</customIcon>
+            <customIcon icon="icon_battery_low">./icons/icon-battery-low.svg</customIcon>
+            <scope>shared</scope>
+        </systemstatus>
+        <!-- Bottom margin, 48 px up from the edge. Shown or hidden by ES-DE's own help setting. -->
+        <helpsystem name="help">
+            <origin>0 0.5</origin>
+            <pos>0.0625 0.955556</pos>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>0.0125</entrySpacing>
+            <iconTextSpacing>0.004167</iconTextSpacing>
+            <scope>shared</scope>
+        </helpsystem>
+    </view>
+</theme>

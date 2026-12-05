@@ -1,0 +1,87 @@
+<!-- Game view, shared by the four list-based game layouts:
+     immersive background in the content field, black list bar, system logo, text list. -->
+<theme>
+    <include>./immersive-gamelist-field.xml</include>
+    <view name="gamelist">
+        <image name="tint">
+            <pos>0.4 0</pos>
+            <size>0.6 1</size>
+            <path>${pixel}</path>
+            <color>${sysTint}</color>
+            <zIndex>0</zIndex>
+        </image>
+        <image name="listBar">
+            <pos>0 0</pos>
+            <size>0.4 1</size>
+            <path>${pixel}</path>
+            <color>000000FF</color>
+            <zIndex>20</zIndex>
+        </image>
+        <image name="listLogo">
+            <origin>0 0.5</origin>
+            <pos>0.0625 0.155556</pos>
+            <maxSize>0.203125 0.088889</maxSize>
+            <path>./../systems/art/logo/${system.theme}.webp</path>
+            <interpolation>linear</interpolation>
+            <zIndex>21</zIndex>
+        </image>
+        <text name="listLogoFallback">
+            <origin>0 0.5</origin>
+            <pos>0.0625 0.155556</pos>
+            <size>0.275 0.088889</size>
+            <text>${system.fullName}</text>
+            <fontPath>${fontDisplay}</fontPath>
+            <fontSize>${fs48}</fontSize>
+            <letterCase>uppercase</letterCase>
+            <color>${white}</color>
+            <opacity>${nameTextOpacity}</opacity>
+            <zIndex>21</zIndex>
+        </text>
+        <!-- 13 rows of 48 px from y 288 -->
+        <textlist name="gamelist">
+            <pos>0.0625 0.266667</pos>
+            <size>0.275 0.577778</size>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <lineSpacing>1.714286</lineSpacing>
+            <horizontalAlignment>left</horizontalAlignment>
+            <primaryColor>${white35}</primaryColor>
+            <secondaryColor>${white35}</secondaryColor>
+            <selectedColor>${white}</selectedColor>
+            <selectedSecondaryColor>${white}</selectedSecondaryColor>
+            <selectorColor>00000000</selectorColor>
+            <selectorColorEnd>00000000</selectorColorEnd>
+            <selectedBackgroundColor>00000000</selectedBackgroundColor>
+            <indicators>symbols</indicators>
+            <systemNameSuffix>true</systemNameSuffix>
+            <textHorizontalScrolling>true</textHorizontalScrolling>
+            <zIndex>50</zIndex>
+        </textlist>
+        <!-- Badges (favorite, completed, ...) overlay the top-right corner of the main media, inset 16 px.
+             Position is set per layout. -->
+        <badges name="badges">
+            <origin>1 0</origin>
+            <size>0.11875 0.044444</size>
+            <horizontalAlignment>right</horizontalAlignment>
+            <direction>row</direction>
+            <lines>1</lines>
+            <itemsPerLine>4</itemsPerLine>
+            <itemMargin>0.00625 -1</itemMargin>
+            <slots>favorite, completed, collection, folder</slots>
+            <customBadgeIcon badge="favorite">./icons/badge-favorite.svg</customBadgeIcon>
+            <customBadgeIcon badge="completed">./icons/badge-completed.svg</customBadgeIcon>
+            <customBadgeIcon badge="collection">./icons/badge-collection.svg</customBadgeIcon>
+            <customBadgeIcon badge="folder">./icons/badge-folder.svg</customBadgeIcon>
+            <interpolation>linear</interpolation>
+            <zIndex>35</zIndex>
+        </badges>
+        <rating name="rating">
+            <size>0 0.02963</size>
+            <filledPath>./icons/rating-filled.svg</filledPath>
+            <unfilledPath>./icons/rating-unfilled.svg</unfilledPath>
+            <hideIfZero>true</hideIfZero>
+            <interpolation>linear</interpolation>
+            <zIndex>45</zIndex>
+        </rating>
+    </view>
+</theme>

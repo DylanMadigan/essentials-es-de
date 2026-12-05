@@ -1,0 +1,65 @@
+<!-- Colour schemes: variables only (ES-DE allows nothing else here). -->
+<theme>
+    <colorScheme name="logo-colour-soft, logo-colour-off, logo-random-soft, logo-random-off">
+        <variables>
+            <artKind>logo</artKind>
+            <!-- List: art fits 624x154. Focus: carousel item 624x154, centred on the screen. -->
+            <artMaxSize>0.325 0.142593</artMaxSize>
+            <artPosList>0.7 0.455556</artPosList>
+            <focusItemSize>0.325 0.142593</focusItemSize>
+        </variables>
+    </colorScheme>
+    <colorScheme name="controller-colour-soft, controller-colour-off, controller-random-soft, controller-random-off">
+        <variables>
+            <artKind>controller</artKind>
+            <!-- List: art fits 720x528. Focus: carousel item 720x528, centred on the screen. -->
+            <artMaxSize>0.375 0.488889</artMaxSize>
+            <artPosList>0.7 0.455556</artPosList>
+            <focusItemSize>0.375 0.488889</focusItemSize>
+        </variables>
+    </colorScheme>
+    <colorScheme name="console-colour-soft, console-colour-off, console-random-soft, console-random-off">
+        <variables>
+            <artKind>console</artKind>
+            <!-- List: art fits 796x796. Focus: carousel item 696x696, centred on the screen. -->
+            <artMaxSize>0.414583 0.737037</artMaxSize>
+            <artPosList>0.7 0.439815</artPosList>
+            <focusItemSize>0.3625 0.644444</focusItemSize>
+        </variables>
+    </colorScheme>
+    <colorScheme name="logo-colour-soft, logo-colour-off, controller-colour-soft, controller-colour-off, console-colour-soft, console-colour-off">
+        <variables>
+            <!-- List / Focus: plain colour field. Carousel: coloured rounded tiles. -->
+            <randomOpacity>0</randomOpacity>
+            <tileSet>tiles</tileSet>
+            <tileTextAlpha>FF</tileTextAlpha>
+        </variables>
+    </colorScheme>
+    <colorScheme name="logo-random-soft, logo-random-off, controller-random-soft, controller-random-off, console-random-soft, console-random-off">
+        <variables>
+            <!-- List / Focus: random game media tinted with the system colour. Carousel: floating art. -->
+            <randomOpacity>1</randomOpacity>
+            <tileSet>float</tileSet>
+            <tileTextAlpha>00</tileTextAlpha>
+        </variables>
+    </colorScheme>
+    <colorScheme name="logo-colour-soft, logo-random-soft, controller-colour-soft, controller-random-soft, console-colour-soft, console-random-soft">
+        <variables>
+            <!-- Soft: the game screenshot zoomed 2x behind everything, shaded by a vertical
+                 gradient. The layer is 2x the screen, so only the middle half of the gradient
+                 shows: 9A -> 34 gives about 50 % at the top of the screen and 30 % at the bottom.
+                 Lower both values to darken further. -->
+            <softOpacity>1</softOpacity>
+            <softTop>9A9A9AFF</softTop>
+            <softBottom>343434FF</softBottom>
+        </variables>
+    </colorScheme>
+    <colorScheme name="logo-colour-off, logo-random-off, controller-colour-off, controller-random-off, console-colour-off, console-random-off">
+        <variables>
+            <!-- Off: no screenshot, only the dark tint of the system colour -->
+            <softOpacity>0</softOpacity>
+            <softTop>9A9A9AFF</softTop>
+            <softBottom>343434FF</softBottom>
+        </variables>
+    </colorScheme>
+</theme>

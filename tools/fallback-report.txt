@@ -1,0 +1,3 @@
+logo (6 name fallbacks): auto-allgames auto-favorites auto-lastplayed custom-collections moonlight stratagus
+controller (6 name fallbacks): auto-allgames auto-favorites auto-lastplayed custom-collections moonlight stratagus
+console (6 name fallbacks): auto-allgames auto-favorites auto-lastplayed custom-collections moonlight stratagus

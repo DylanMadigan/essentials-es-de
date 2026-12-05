@@ -1,0 +1,49 @@
+<!-- System view pieces shared by List and Focus: colour field, random media, info line.
+     Positions are set in sys-list.xml / sys-focus.xml. -->
+<theme>
+    <view name="system">
+        <!-- Colour field (always on; it is also the fallback when there is no random media) -->
+        <image name="field">
+            <path>${pixel}</path>
+            <color>${sysColor}</color>
+            <zIndex>1</zIndex>
+        </image>
+        <!-- Random media: a random game's screenshot, tinted with the darkened system colour -->
+        <gameselector name="bg">
+            <selection>random</selection>
+            <gameCount>1</gameCount>
+        </gameselector>
+        <image name="randomMedia">
+            <origin>0.5 0.5</origin>
+            <imageType>screenshot, titlescreen, fanart</imageType>
+            <gameselector>bg</gameselector>
+            <interpolation>nearest</interpolation>
+            <color>${sysColorDim}</color>
+            <opacity>${randomOpacity}</opacity>
+            <zIndex>2</zIndex>
+        </image>
+        <!-- Info line "years · N games": years end at the centre line, the count starts there.
+             Systems without baked years show the count alone, centred. -->
+        <text name="infoYears">
+            <origin>1 0</origin>
+            <size>0.3 0.044444</size>
+            <text>${sysYears}</text>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <horizontalAlignment>right</horizontalAlignment>
+            <color>${white}</color>
+            <opacity>${sysYearsOpacity}</opacity>
+            <zIndex>7</zIndex>
+        </text>
+        <text name="infoCount">
+            <origin>${sysCountOrigin}</origin>
+            <size>0.475 0.044444</size>
+            <systemdata>gamecountGames</systemdata>
+            <fontPath>${fontLight}</fontPath>
+            <fontSize>${fs28}</fontSize>
+            <horizontalAlignment>${sysCountAlign}</horizontalAlignment>
+            <color>${white}</color>
+            <zIndex>7</zIndex>
+        </text>
+    </view>
+</theme>
