@@ -18,14 +18,14 @@ Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de
   Any System view can be combined with any game view.
   <br>
   <br>
-  <img src="resources/previews/1-Essentials_List-Any_Logo-Colour-Any.png" width="49%">
-  <img src="resources/previews/2-Essentials_Any-Screenshot%20%2B%20Box_Any-Any-Soft.png" width="49%">
+  <img src="resources/previews/1-Essentials_List-Any_Logo-Colour-Any.png" width="100%">
+  <img src="resources/previews/2-Essentials_Any-Screenshot%20%2B%20Box_Any-Any-Soft.png" width="100%">
   <br>
-  <img src="resources/previews/3-Essentials_Carousel-Any_Console-Colour-Off.png" width="49%">
-  <img src="resources/previews/4-Essentials_Any-Carousel_Any-Any-Off.png" width="49%">
+  <img src="resources/previews/3-Essentials_Carousel-Any_Console-Colour-Off.png" width="100%">
+  <img src="resources/previews/4-Essentials_Any-Carousel_Any-Any-Off.png" width="100%">
   <br>
-  <img src="resources/previews/5-Essentials_Focus-Any_Controller-Random%20media-Any.png" width="49%">
-  <img src="resources/previews/6-Essentials_Any-Screenshot%20%2B%20Metadata_Any-Any-Soft.png" width="49%"><br>
+  <img src="resources/previews/5-Essentials_Focus-Any_Controller-Random%20media-Any.png" width="100%">
+  <img src="resources/previews/6-Essentials_Any-Screenshot%20%2B%20Metadata_Any-Any-Soft.png" width="100%"><br>
   <img src="resources/previews/7-Variant Options.png" width="100%">
 </p>
 
