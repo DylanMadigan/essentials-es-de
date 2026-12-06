@@ -52,4 +52,4 @@ The credit is kept because it is part of the image set's attribution.)
 ## Essentials
 
 - Designed by Dylan Madigan
-- Developed utilizing Claude Code.
+- Developed utilizing Claude.

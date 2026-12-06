@@ -1,20 +1,17 @@
 # Essentials (ES-DE Version)
 
 A clean, colour-led theme for [ES-DE](https://es-de.org/), built for 16:9 handhelds like the
-AYN Odin 2 Portal. Every system gets its own colour, every game gets a soft backdrop from its own
-screenshot. Includes List and Carousel formats. 
+AYN Odin 2 Portal. Every system gets its own colour, every game gets a blurred backdrop from its own
+screenshot, and you choose how you move through it all: a list, one system at a time, or a carousel.
 
 Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de) and
 [NSO Menu Interpreted](https://github.com/anthonycaccese/nso-menu-interpreted-es-de) by Anthony Caccese.
 
-
 [![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/releases/latest)
-
-
 
 ## Preview
 
-<p align="center">
+<p>
   Any System view can be combined with any game view.
   <br>
   <br>
@@ -26,31 +23,35 @@ Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de
   <br>
   <img src="resources/previews/5-Essentials_Focus-Any_Controller-Random%20media-Any.png" width="100%">
   <img src="resources/previews/6-Essentials_Any-Screenshot%20%2B%20Metadata_Any-Any-Soft.png" width="100%"><br>
-  <img src="resources/previews/7-Variant Options.png" width="100%">
 </p>
-
 
 ## Configuration options
 
 Everything is set from ES-DE's **UI Settings** menu.
 
-- `Theme Variant`: how you navigate. Each variant pairs a system view with a game view (15 in all).
+Both menus use the same pattern: the part before `||` is the system view, the part after it is the game view.
+
+- `Theme Variant`: how you navigate (15 in all), named `System view  ||  Game view`, for example `List  ||  Screen + Box`.
   - **System view**
     - `List`: a text list of systems beside the selected system's artwork
     - `Focus`: one system fills the screen; left and right slide to the next one
     - `Carousel`: a row of system tiles
   - **Game view**
-    - `Screenshot + Box`: screenshot (plays the video after 2 seconds) with the box art in front
-    - `Box + Metadata`: box art with rating, release date, players, play time and description
-    - `Box only`: large box art with the rating
-    - `Screenshot + Metadata`: screenshot with rating, release date, players, play time and description
+    - `Screen + Box`: screenshot (plays the video after 2 seconds) with the box art in front
+    - `Box + Meta`: box art with rating, release date, players, play time and description
+    - `Box`: large box art with the rating
+    - `Screen + Meta`: screenshot with rating, release date, players, play time and description
     - `Carousel`: a row of boxes with name, rating and release date
-- `Theme Color Scheme`: what the system view shows and how game backgrounds look (12 in all).
+- `Theme Color Scheme`: the system artwork and the backgrounds (15 in all), named
+  `Artwork + System background  ||  Game background`, for example `Logo + Color  ||  Blur`.
   - **Artwork**: `Logo`, `Controller` or `Console`
-  - **System background**: `Colour` (the system's own colour, or coloured tiles on the carousel) or
-    `Random media` (a random screenshot from that system, tinted with its colour, or floating art on the carousel)
-  - **Immersive background**: `Soft` (the game's screenshot, zoomed and shaded behind everything) or
-    `Off` (a dark tint of the system colour)
+  - **System background**: `Color` (the system's own color; on the carousel, colored tiles on a dark
+    shade of that color) or `Media` (a random screenshot from that system, tinted with its color; on the
+    carousel, floating art over a blurred random screenshot)
+  - **Game background**: `Blur` (the game's screenshot, zoomed and shaded behind everything) or
+    `Color` (a dark shade of the system color)
+  - **OLED** (`Logo + OLED`, `Controller + OLED`, `Console + OLED`): true black behind every system and
+    game view, with floating art on the system carousel
 - `Theme Font Size`: `Small` (the default), `Medium` or `Large`. List rows grow with the text.
 - `Theme Transitions`: leave on `Automatic`. List and Carousel switch between systems instantly;
   Focus fades the background while the artwork slides.
@@ -72,11 +73,10 @@ For the best results, scrape these media types:
 - Videos (the screenshot layouts play them)
 
 Layouts still work with missing media. If a whole system has no screenshots, the screenshot layouts
-switch to their box counterpart, and box layouts switch to Screenshot + Metadata when a system has no
+switch to their box counterpart, and box layouts switch to Screen + Meta when a system has no
 box art. This uses ES-DE's *theme variant triggers*. If you notice slow scrolling or startup, turn off
 **UI Settings > Enable theme variant triggers**.
 
-## Customizations
 
 ### Navigation sounds
 
@@ -143,6 +143,5 @@ Creative Commons [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa
 and adapt this theme with attribution, you must share your changes under the same licence, and you may
 not use it commercially. See `LICENSE.md`.
 
-## Download
 
 [![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/releases/latest)

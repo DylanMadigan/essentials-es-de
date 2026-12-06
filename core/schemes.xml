@@ -1,65 +1,98 @@
-<!-- Colour schemes: variables only (ES-DE allows nothing else here). -->
+<!-- Colour schemes: variables only (ES-DE allows nothing else here).
+     Scheme ids: <artwork>-<system background>-<game background>, or <artwork>-oled.
+       System background  color: the system colour (Carousel: coloured tiles on the carousel tint)
+                          media: random game media (Carousel: floating art on a blurred random screenshot)
+       Game background    blur:  the game screenshot zoomed and shaded behind everything
+                          color: the dark tint of the system colour
+       oled               true black behind both views; floating art on the system carousel -->
 <theme>
-    <colorScheme name="logo-colour-soft, logo-colour-off, logo-random-soft, logo-random-off">
+    <colorScheme name="logo-color-blur, logo-color-color, logo-media-blur, logo-media-color, logo-oled">
         <variables>
+            <!-- Artwork. List: art fits 624x154. Focus: carousel item 624x154, centred on the screen. -->
             <artKind>logo</artKind>
-            <!-- List: art fits 624x154. Focus: carousel item 624x154, centred on the screen. -->
             <artMaxSize>0.325 0.142593</artMaxSize>
             <artPosList>0.7 0.455556</artPosList>
             <focusItemSize>0.325 0.142593</focusItemSize>
         </variables>
     </colorScheme>
-    <colorScheme name="controller-colour-soft, controller-colour-off, controller-random-soft, controller-random-off">
+    <colorScheme name="controller-color-blur, controller-color-color, controller-media-blur, controller-media-color, controller-oled">
         <variables>
+            <!-- Artwork. List: art fits 720x528. Focus: carousel item 720x528, centred on the screen. -->
             <artKind>controller</artKind>
-            <!-- List: art fits 720x528. Focus: carousel item 720x528, centred on the screen. -->
             <artMaxSize>0.375 0.488889</artMaxSize>
             <artPosList>0.7 0.455556</artPosList>
             <focusItemSize>0.375 0.488889</focusItemSize>
         </variables>
     </colorScheme>
-    <colorScheme name="console-colour-soft, console-colour-off, console-random-soft, console-random-off">
+    <colorScheme name="console-color-blur, console-color-color, console-media-blur, console-media-color, console-oled">
         <variables>
+            <!-- Artwork. List: art fits 796x796. Focus: carousel item 696x696, centred on the screen. -->
             <artKind>console</artKind>
-            <!-- List: art fits 796x796. Focus: carousel item 696x696, centred on the screen. -->
             <artMaxSize>0.414583 0.737037</artMaxSize>
             <artPosList>0.7 0.439815</artPosList>
             <focusItemSize>0.3625 0.644444</focusItemSize>
         </variables>
     </colorScheme>
-    <colorScheme name="logo-colour-soft, logo-colour-off, controller-colour-soft, controller-colour-off, console-colour-soft, console-colour-off">
+    <colorScheme name="logo-color-blur, logo-color-color, logo-media-blur, logo-media-color, logo-oled, controller-color-blur, controller-color-color, controller-media-blur, controller-media-color, controller-oled, console-color-blur, console-color-color, console-media-blur, console-media-color, console-oled">
         <variables>
-            <!-- List / Focus: plain colour field. Carousel: coloured rounded tiles. -->
+            <!-- Blur shading, used wherever a blurred screenshot shows. The layer is 2x the screen, so only
+                 the middle half of the gradient shows: 8A -> 2E gives about 45 % at the top of the screen and
+                 27 % at the bottom. Lower both values to darken further. -->
+            <softTop>8A8A8AFF</softTop>
+            <softBottom>2E2E2EFF</softBottom>
+        </variables>
+    </colorScheme>
+    <colorScheme name="logo-color-blur, logo-color-color, controller-color-blur, controller-color-color, console-color-blur, console-color-color">
+        <variables>
+            <!-- System background: Color. List / Focus: plain colour field. Carousel: coloured tiles on the carousel tint. -->
+            <sysFieldColor>${sysColor}</sysFieldColor>
             <randomOpacity>0</randomOpacity>
             <tileSet>tiles</tileSet>
             <tileTextAlpha>FF</tileTextAlpha>
+            <sysCarTint>${sysTintCarousel}</sysCarTint>
+            <sysSoftOpacity>0</sysSoftOpacity>
         </variables>
     </colorScheme>
-    <colorScheme name="logo-random-soft, logo-random-off, controller-random-soft, controller-random-off, console-random-soft, console-random-off">
+    <colorScheme name="logo-media-blur, logo-media-color, controller-media-blur, controller-media-color, console-media-blur, console-media-color">
         <variables>
-            <!-- List / Focus: random game media tinted with the system colour. Carousel: floating art. -->
+            <!-- System background: Media. List / Focus: random game media tinted with the system colour.
+                 Carousel: floating art on a blurred random screenshot. -->
+            <sysFieldColor>${sysColor}</sysFieldColor>
             <randomOpacity>1</randomOpacity>
             <tileSet>float</tileSet>
             <tileTextAlpha>00</tileTextAlpha>
+            <sysCarTint>${sysTintCarousel}</sysCarTint>
+            <sysSoftOpacity>1</sysSoftOpacity>
         </variables>
     </colorScheme>
-    <colorScheme name="logo-colour-soft, logo-random-soft, controller-colour-soft, controller-random-soft, console-colour-soft, console-random-soft">
+    <colorScheme name="logo-color-blur, logo-media-blur, controller-color-blur, controller-media-blur, console-color-blur, console-media-blur">
         <variables>
-            <!-- Soft: the game screenshot zoomed 2x behind everything, shaded by a vertical
-                 gradient. The layer is 2x the screen, so only the middle half of the gradient
-                 shows: 9A -> 34 gives about 50 % at the top of the screen and 30 % at the bottom.
-                 Lower both values to darken further. -->
+            <!-- Game background: Blur. The game screenshot over the system tint. -->
             <softOpacity>1</softOpacity>
-            <softTop>9A9A9AFF</softTop>
-            <softBottom>343434FF</softBottom>
+            <gameTint>${sysTint}</gameTint>
+            <gameCarTint>${sysTintCarousel}</gameCarTint>
         </variables>
     </colorScheme>
-    <colorScheme name="logo-colour-off, logo-random-off, controller-colour-off, controller-random-off, console-colour-off, console-random-off">
+    <colorScheme name="logo-color-color, logo-media-color, controller-color-color, controller-media-color, console-color-color, console-media-color">
         <variables>
-            <!-- Off: no screenshot, only the dark tint of the system colour -->
+            <!-- Game background: Color. No screenshot, only the dark tint of the system colour. -->
             <softOpacity>0</softOpacity>
-            <softTop>9A9A9AFF</softTop>
-            <softBottom>343434FF</softBottom>
+            <gameTint>${sysTint}</gameTint>
+            <gameCarTint>${sysTintCarousel}</gameCarTint>
+        </variables>
+    </colorScheme>
+    <colorScheme name="logo-oled, controller-oled, console-oled">
+        <variables>
+            <!-- OLED: true black behind the system and game views; floating art on the system carousel. -->
+            <sysFieldColor>000000</sysFieldColor>
+            <randomOpacity>0</randomOpacity>
+            <tileSet>float</tileSet>
+            <tileTextAlpha>00</tileTextAlpha>
+            <sysCarTint>000000</sysCarTint>
+            <sysSoftOpacity>0</sysSoftOpacity>
+            <softOpacity>0</softOpacity>
+            <gameTint>000000</gameTint>
+            <gameCarTint>000000</gameCarTint>
         </variables>
     </colorScheme>
 </theme>

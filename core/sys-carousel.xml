@@ -1,6 +1,6 @@
 <!-- System view, Carousel navigation. Selected tile 528 px, others 384 px, gap 48,
      all resting on the same floor as the game carousel (y 672), selected item at x 360.
-     Background = random game media in the chosen immersive style. -->
+     Background = system tint (Color), blurred random game media (Media) or black (OLED). -->
 <theme>
     <include>./immersive-system.xml</include>
     <view name="system">
@@ -12,7 +12,7 @@
             <pos>0 0</pos>
             <size>1 1</size>
             <path>${pixel}</path>
-            <color>${sysTint}</color>
+            <color>${sysCarTint}</color>
             <zIndex>0</zIndex>
         </image>
         <carousel name="systemCarousel">

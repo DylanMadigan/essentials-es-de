@@ -202,11 +202,13 @@ def cover_geometry(r):
 def data_xml(colour, years, ratio, known=True):
     c = hex2rgb(colour)
     dim = tuple(v * 0.75 for v in c)                       # random-media tint
-    tint = tuple(21 * 0.95 + v * 0.05 for v in c)          # Off: #1D1515 for SNES
+    tint = tuple(21 * 0.95 + v * 0.05 for v in c)          # game Color, list layouts: #1D1515 for SNES
+    car = tuple(21 * 0.88 + v * 0.12 for v in c)          # carousels (Color): #271414 for SNES
     v = {
         "sysColor": colour.lstrip("#").upper(),
         "sysColorDim": rgb2hex(dim),
         "sysTint": rgb2hex(tint),
+        "sysTintCarousel": rgb2hex(car),
         "nameTextOpacity": "0" if known else "1",
     }
     if years:

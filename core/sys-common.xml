@@ -5,7 +5,7 @@
         <!-- Colour field (always on; it is also the fallback when there is no random media) -->
         <image name="field">
             <path>${pixel}</path>
-            <color>${sysColor}</color>
+            <color>${sysFieldColor}</color>
             <zIndex>1</zIndex>
         </image>
         <!-- Random media: a random game's screenshot, tinted with the darkened system colour -->

@@ -10,7 +10,7 @@
             <pos>0 0</pos>
             <size>1 1</size>
             <path>${pixel}</path>
-            <color>${sysTint}</color>
+            <color>${gameCarTint}</color>
             <zIndex>0</zIndex>
         </image>
         <carousel name="gameCarousel">

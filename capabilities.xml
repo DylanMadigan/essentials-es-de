@@ -43,7 +43,7 @@
 
     <!-- Theme variant: system navigation x game navigation (15) -->
     <variant name="list-shotbox">
-        <label>List · Screenshot + Box</label>
+        <label>List  ||  Screen + Box</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -52,7 +52,7 @@
         </override>
     </variant>
     <variant name="list-boxmeta">
-        <label>List · Box + Metadata</label>
+        <label>List  ||  Box + Meta</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -61,7 +61,7 @@
         </override>
     </variant>
     <variant name="list-boxonly">
-        <label>List · Box only</label>
+        <label>List  ||  Box</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -70,7 +70,7 @@
         </override>
     </variant>
     <variant name="list-shotmeta">
-        <label>List · Screenshot + Metadata</label>
+        <label>List  ||  Screen + Meta</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -79,11 +79,11 @@
         </override>
     </variant>
     <variant name="list-carousel">
-        <label>List · Carousel</label>
+        <label>List  ||  Carousel</label>
         <selectable>true</selectable>
     </variant>
     <variant name="focus-shotbox">
-        <label>Focus · Screenshot + Box</label>
+        <label>Focus  ||  Screen + Box</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -92,7 +92,7 @@
         </override>
     </variant>
     <variant name="focus-boxmeta">
-        <label>Focus · Box + Metadata</label>
+        <label>Focus  ||  Box + Meta</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -101,7 +101,7 @@
         </override>
     </variant>
     <variant name="focus-boxonly">
-        <label>Focus · Box only</label>
+        <label>Focus  ||  Box</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -110,7 +110,7 @@
         </override>
     </variant>
     <variant name="focus-shotmeta">
-        <label>Focus · Screenshot + Metadata</label>
+        <label>Focus  ||  Screen + Meta</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -119,11 +119,11 @@
         </override>
     </variant>
     <variant name="focus-carousel">
-        <label>Focus · Carousel</label>
+        <label>Focus  ||  Carousel</label>
         <selectable>true</selectable>
     </variant>
     <variant name="carousel-shotbox">
-        <label>Carousel · Screenshot + Box</label>
+        <label>Carousel  ||  Screen + Box</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -132,7 +132,7 @@
         </override>
     </variant>
     <variant name="carousel-boxmeta">
-        <label>Carousel · Box + Metadata</label>
+        <label>Carousel  ||  Box + Meta</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -141,7 +141,7 @@
         </override>
     </variant>
     <variant name="carousel-boxonly">
-        <label>Carousel · Box only</label>
+        <label>Carousel  ||  Box</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -150,7 +150,7 @@
         </override>
     </variant>
     <variant name="carousel-shotmeta">
-        <label>Carousel · Screenshot + Metadata</label>
+        <label>Carousel  ||  Screen + Meta</label>
         <selectable>true</selectable>
         <override>
             <trigger>noMedia</trigger>
@@ -159,45 +159,55 @@
         </override>
     </variant>
     <variant name="carousel-carousel">
-        <label>Carousel · Carousel</label>
+        <label>Carousel  ||  Carousel</label>
         <selectable>true</selectable>
     </variant>
 
-    <!-- Theme color scheme: artwork x system background x immersive background (12) -->
-    <colorScheme name="logo-colour-soft">
-        <label>Logo · Colour · Soft</label>
+    <!-- Theme color scheme: artwork + system background || game background, plus OLED (15).
+         Before "||" is the system view, after it the game view. OLED makes every background black. -->
+    <colorScheme name="logo-color-blur">
+        <label>Logo + Color  ||  Blur</label>
     </colorScheme>
-    <colorScheme name="logo-colour-off">
-        <label>Logo · Colour · Off</label>
+    <colorScheme name="logo-color-color">
+        <label>Logo + Color  ||  Color</label>
     </colorScheme>
-    <colorScheme name="logo-random-soft">
-        <label>Logo · Random media · Soft</label>
+    <colorScheme name="logo-media-blur">
+        <label>Logo + Media  ||  Blur</label>
     </colorScheme>
-    <colorScheme name="logo-random-off">
-        <label>Logo · Random media · Off</label>
+    <colorScheme name="logo-media-color">
+        <label>Logo + Media  ||  Color</label>
     </colorScheme>
-    <colorScheme name="controller-colour-soft">
-        <label>Controller · Colour · Soft</label>
+    <colorScheme name="logo-oled">
+        <label>Logo + OLED</label>
     </colorScheme>
-    <colorScheme name="controller-colour-off">
-        <label>Controller · Colour · Off</label>
+    <colorScheme name="controller-color-blur">
+        <label>Controller + Color  ||  Blur</label>
     </colorScheme>
-    <colorScheme name="controller-random-soft">
-        <label>Controller · Random media · Soft</label>
+    <colorScheme name="controller-color-color">
+        <label>Controller + Color  ||  Color</label>
     </colorScheme>
-    <colorScheme name="controller-random-off">
-        <label>Controller · Random media · Off</label>
+    <colorScheme name="controller-media-blur">
+        <label>Controller + Media  ||  Blur</label>
     </colorScheme>
-    <colorScheme name="console-colour-soft">
-        <label>Console · Colour · Soft</label>
+    <colorScheme name="controller-media-color">
+        <label>Controller + Media  ||  Color</label>
     </colorScheme>
-    <colorScheme name="console-colour-off">
-        <label>Console · Colour · Off</label>
+    <colorScheme name="controller-oled">
+        <label>Controller + OLED</label>
     </colorScheme>
-    <colorScheme name="console-random-soft">
-        <label>Console · Random media · Soft</label>
+    <colorScheme name="console-color-blur">
+        <label>Console + Color  ||  Blur</label>
     </colorScheme>
-    <colorScheme name="console-random-off">
-        <label>Console · Random media · Off</label>
+    <colorScheme name="console-color-color">
+        <label>Console + Color  ||  Color</label>
+    </colorScheme>
+    <colorScheme name="console-media-blur">
+        <label>Console + Media  ||  Blur</label>
+    </colorScheme>
+    <colorScheme name="console-media-color">
+        <label>Console + Media  ||  Color</label>
+    </colorScheme>
+    <colorScheme name="console-oled">
+        <label>Console + OLED</label>
     </colorScheme>
 </themeCapabilities>

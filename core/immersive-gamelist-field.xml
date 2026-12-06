@@ -1,5 +1,5 @@
-<!-- Soft immersive background: the game screenshot (fallback title screen, then fan art),
-     zoomed 2x with linear filtering, shaded top to bottom. Opacity 0 (scheme "Off") disables it. -->
+<!-- Blur background: the game screenshot (fallback title screen, then fan art),
+     zoomed 2x with linear filtering, shaded top to bottom. Opacity 0 (Color / OLED) disables it. -->
 <theme>
     <view name="gamelist">
         <image name="soft">

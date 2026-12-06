@@ -1,5 +1,5 @@
-<!-- Soft immersive background: the game screenshot (fallback title screen, then fan art),
-     zoomed 2x with linear filtering, shaded top to bottom. Opacity 0 (scheme "Off") disables it. -->
+<!-- Blur background: the game screenshot (fallback title screen, then fan art),
+     zoomed 2x with linear filtering, shaded top to bottom. Opacity 0 (system Color / OLED) disables it. -->
 <theme>
     <view name="system">
         <image name="soft">
@@ -11,7 +11,7 @@
             <color>${softTop}</color>
             <colorEnd>${softBottom}</colorEnd>
             <gradientType>vertical</gradientType>
-            <opacity>${softOpacity}</opacity>
+            <opacity>${sysSoftOpacity}</opacity>
             <gameselector>bg</gameselector>
             <zIndex>1</zIndex>
         </image>

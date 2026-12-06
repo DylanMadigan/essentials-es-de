@@ -7,7 +7,7 @@
             <pos>0.4 0</pos>
             <size>0.6 1</size>
             <path>${pixel}</path>
-            <color>${sysTint}</color>
+            <color>${gameTint}</color>
             <zIndex>0</zIndex>
         </image>
         <image name="listBar">
