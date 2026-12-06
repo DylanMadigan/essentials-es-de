@@ -8,7 +8,7 @@ Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de
 [NSO Menu Interpreted](https://github.com/anthonycaccese/nso-menu-interpreted-es-de) by Anthony Caccese.
 
 
-[![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/archive/refs/heads/main.zip)
+[![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/releases/latest)
 
 
 
@@ -145,4 +145,4 @@ not use it commercially. See `LICENSE.md`.
 
 ## Download
 
-[![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/archive/refs/heads/main.zip)
+[![Download](https://img.shields.io/badge/Download-Theme%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/DylanMadigan/essentials-es-de/releases/latest)
