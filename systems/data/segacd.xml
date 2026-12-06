@@ -11,9 +11,21 @@
         <sysYearsOpacity>1</sysYearsOpacity>
         <sysCountOrigin>0 0</sysCountOrigin>
         <sysCountAlign>left</sysCountAlign>
-        <sysCountPosCarousel>0.1875 0.755556</sysCountPosCarousel>
+        <sysCountCarY>0.755556</sysCountCarY>
+        <sysCountCarYXL>0.8</sysCountCarYXL>
         <badgeBoxMeta>0.661407 0.125926</badgeBoxMeta>
         <badgeBoxOnly>0.825509 0.125926</badgeBoxOnly>
         <ratingBoxOnly>0.7 0.822222</ratingBoxOnly>
+        <badgeBoxMetaXL>0.709597 0.125926</badgeBoxMetaXL>
+        <badgeBoxOnlyXL>0.875509 0.125926</badgeBoxOnlyXL>
+        <ratingBoxOnlyXL>0.75 0.822222</ratingBoxOnlyXL>
+        <badgeBoxMeta43>0.744922 0.125926</badgeBoxMeta43>
+        <badgeBoxOnly43>0.905556 0.148682</badgeBoxOnly43>
+        <ratingBoxOnly43>0.75 0.799466</ratingBoxOnly43>
+        <badgeBoxMeta11>0.742224 0.125926</badgeBoxMeta11>
+        <badgeBoxOnly11>0.92963 0.188893</badgeBoxOnly11>
+        <ratingBoxOnly11>0.75 0.759255</ratingBoxOnly11>
+        <badgeCar43>0.615536 0.148148</badgeCar43>
+        <badgeCar11>0.654047 0.148148</badgeCar11>
     </variables>
 </theme>

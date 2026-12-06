@@ -1,11 +1,13 @@
 <!--
 theme name:  Essentials (essentials-es-de)
-built for:   AYN Odin 2 Portal, ES-DE for Android, 16:9 1920x1080
+built for:   AYN Odin 2 Portal, ES-DE for Android, 16:9 1920x1080; also 4:3 and 1:1
 based on:    Art Book Next (ES-DE Edition) by Anthony Caccese
 license:     Creative Commons CC BY-NC-SA 4.0 (see LICENSE.md and CREDITS.md)
 
 Load order matters: ES-DE resolves variables when they are read, so the
-per-system data comes first, then the colour schemes, then the layouts.
+per-system data comes first, then the colour schemes, then the type scale, then the layouts.
+Every layout is included inside an <aspectRatio> block straight after that screen's geometry
+file (core/geo-*.xml), so the layout always reads the geometry for the current screen.
 -->
 <theme>
     <!-- 1. Per-system data: colour, years, badge anchors. Unknown systems keep _default. -->
@@ -15,7 +17,7 @@ per-system data comes first, then the colour schemes, then the layouts.
     <!-- 2. Colour schemes (artwork x system background x immersive) -->
     <include>./core/schemes.xml</include>
 
-    <!-- 3. Shared elements: fonts and type sizes, clock, system status, help prompts -->
+    <!-- 3. Shared: fonts, type scale (five font sizes), colours -->
     <include>./core/base.xml</include>
 
     <!-- Navigation sounds (optional; instructions in sounds/sounds.xml). Empty by default, so ES-DE
@@ -32,38 +34,150 @@ per-system data comes first, then the colour schemes, then the layouts.
         <transitions>essentials-focus</transitions>
     </variant>
 
-    <!-- 4. System view, by system navigation -->
+    <!-- 4. System view, by system navigation, plus the clock, status and menu help (chrome.xml) -->
     <variant name="list-shotbox, list-boxmeta, list-boxonly, list-shotmeta, list-carousel">
-        <include>./core/sys-list.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-list.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-list.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-list.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="focus-shotbox, focus-boxmeta, focus-boxonly, focus-shotmeta, focus-carousel">
-        <include>./core/sys-focus.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-focus.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-focus.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-focus.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="carousel-shotbox, carousel-boxmeta, carousel-boxonly, carousel-shotmeta, carousel-carousel">
-        <include>./core/sys-carousel.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-carousel.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-carousel.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/chrome.xml</include>
+            <include>./core/sys-carousel.xml</include>
+        </aspectRatio>
     </variant>
 
     <!-- 5. Game view, by game navigation -->
     <variant name="list-shotbox, list-boxmeta, list-boxonly, list-shotmeta,
                    focus-shotbox, focus-boxmeta, focus-boxonly, focus-shotmeta,
                    carousel-shotbox, carousel-boxmeta, carousel-boxonly, carousel-shotmeta">
-        <include>./core/game-list-common.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/game-list-common.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/game-list-common.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/game-list-common.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="list-shotbox, focus-shotbox, carousel-shotbox">
-        <include>./core/game-shotbox.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/game-shotbox.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/game-shotbox.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/game-shotbox.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="list-boxmeta, focus-boxmeta, carousel-boxmeta">
-        <include>./core/game-boxmeta.xml</include>
-        <include>./core/game-metarows.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/game-boxmeta.xml</include>
+            <include>./core/game-metarows.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/game-boxmeta.xml</include>
+            <include>./core/game-metarows.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/game-boxmeta.xml</include>
+            <include>./core/game-metarows.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="list-boxonly, focus-boxonly, carousel-boxonly">
-        <include>./core/game-boxonly.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/game-boxonly.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/game-boxonly.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/game-boxonly.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="list-shotmeta, focus-shotmeta, carousel-shotmeta">
-        <include>./core/game-shotmeta.xml</include>
-        <include>./core/game-metarows.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/game-shotmeta.xml</include>
+            <include>./core/game-metarows.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/game-shotmeta.xml</include>
+            <include>./core/game-metarows.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/game-shotmeta.xml</include>
+            <include>./core/game-metarows.xml</include>
+        </aspectRatio>
     </variant>
     <variant name="list-carousel, focus-carousel, carousel-carousel">
-        <include>./core/game-carousel.xml</include>
+        <aspectRatio name="16:9">
+            <include>./core/geo-16x9.xml</include>
+            <include>./core/game-carousel.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./core/geo-4x3.xml</include>
+            <include>./core/game-carousel.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./core/geo-1x1.xml</include>
+            <include>./core/game-carousel.xml</include>
+        </aspectRatio>
     </variant>
 </theme>

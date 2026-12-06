@@ -1,0 +1,196 @@
+<!-- Screen geometry for 1:1 (1080 x 1080): positions and sizes that depend on the screen width.
+     ES-DE measures x and widths as fractions of the screen width, so each aspect ratio has its own file.
+     Included from theme.xml (inside <aspectRatio>) before the layouts that read these variables.
+     Margins: 60 px outer, list column = half the width, media area 600-1020. -->
+<theme>
+    <variables>
+        <clockPos>0.055556 0.044444</clockPos>
+        <statusPos>0.944444 0.044444</statusPos>
+        <helpSpacing>0.022222</helpSpacing>
+        <helpIconSpacing>0.007407</helpIconSpacing>
+        <menuHelpPos>0.5 0.955556</menuHelpPos>
+        <menuHelpOrigin>0.5 0.5</menuHelpOrigin>
+        <sysHelpPos>0.5 0.955556</sysHelpPos>
+        <sysHelpOrigin>0.5 0.5</sysHelpOrigin>
+        <glHelpAEntries>back, start, a, b, x, y, left/right, thumbstickclick</glHelpAEntries>
+        <glHelpAPos>0.5 0.955556</glHelpAPos>
+        <glHelpAOrigin>0.5 0.5</glHelpAOrigin>
+        <glHelpBScope>none</glHelpBScope>
+        <glHelpBPos>0.5 0.916667</glHelpBPos>
+        <glHelpBOrigin>0.5 0.5</glHelpBOrigin>
+        <gcHelpAEntries>back, start, a, b, x, y, left/right, thumbstickclick</gcHelpAEntries>
+        <gcHelpAPos>0.5 0.955556</gcHelpAPos>
+        <gcHelpAOrigin>0.5 0.5</gcHelpAOrigin>
+        <gcHelpBScope>none</gcHelpBScope>
+        <gcHelpBPos>0.5 0.916667</gcHelpBPos>
+        <gcHelpBOrigin>0.5 0.5</gcHelpBOrigin>
+        <carItemSize>0.355556 0.355556</carItemSize>
+        <carMaxItems>2.5</carMaxItems>
+        <carSelMargins>0.066667 0.066667</carSelMargins>
+        <carOffset>0</carOffset>
+        <carTextX>0.055556</carTextX>
+        <scNameW>0.888889</scNameW>
+        <gcNameW>0.888889</gcNameW>
+        <carAlign>center</carAlign>
+        <gcRatingOrigin>0.5 0</gcRatingOrigin>
+        <gcRatingX>0.5</gcRatingX>
+        <gcBadgeOrigin>1 0</gcBadgeOrigin>
+        <gcBadgeSize>0.1 0.044444</gcBadgeSize>
+        <gcBadgeMargin>0.011111 -1</gcBadgeMargin>
+        <gcBadgeFav>./icons/badge-favorite.svg</gcBadgeFav>
+        <gcBadgeDone>./icons/badge-completed.svg</gcBadgeDone>
+        <gcBadgePos>${badgeCar11}</gcBadgePos>
+        <slListBarColor>00000000</slListBarColor>
+        <slFieldPos>0 0</slFieldPos>
+        <slFieldSize>1 1</slFieldSize>
+        <slMediaPos>0.5 0.5</slMediaPos>
+        <slMediaCrop>1 1</slMediaCrop>
+        <slArtX>0.75</slArtX>
+        <slFallbackPos>0.75 0.455556</slFallbackPos>
+        <slFallbackSize>0.388889 0.688889</slFallbackSize>
+        <slListPos>0.055556 0.111111</slListPos>
+        <slListSize>0.388889 0.755556</slListSize>
+        <slInfoPos>0.75 0.844444</slInfoPos>
+        <glTintPos>0 0</glTintPos>
+        <glTintSize>1 1</glTintSize>
+        <glBarColor>00000000</glBarColor>
+        <glSoftPos>0.5 0.5</glSoftPos>
+        <glLogoPos>0.055556 0.155556</glLogoPos>
+        <glLogoMax>0.361111 0.088889</glLogoMax>
+        <glFallbackSize>0.388889 0.088889</glFallbackSize>
+        <glListPos>0.055556 0.266667</glListPos>
+        <glListSize>0.388889 0.577778</glListSize>
+        <glBadgeSize>0.211111 0.044444</glBadgeSize>
+        <glBadgeMargin>0.011111 -1</glBadgeMargin>
+        <iconSize>0.022222 0.022222</iconSize>
+        <smShotPos>0.555556 0.111111</smShotPos>
+        <smShotSize>0.388889 0.291667</smShotSize>
+        <smBadgePos>0.92963 0.125926</smBadgePos>
+        <bmBoxPos>0.555556 0.402778</bmBoxPos>
+        <bmBoxMax>0.388889 0.291667</bmBoxMax>
+        <mrRatingPos>0.555556 0.432407</mrRatingPos>
+        <mrIconDatePos>0.555556 0.491667</mrIconDatePos>
+        <mrIconPlayersPos>0.555556 0.536111</mrIconPlayersPos>
+        <mrIconPlaytimePos>0.555556 0.580556</mrIconPlaytimePos>
+        <mrDatePos>0.6 0.469444</mrDatePos>
+        <mrPlayersPos>0.6 0.513889</mrPlayersPos>
+        <mrPlaytimePos>0.6 0.558333</mrPlaytimePos>
+        <mrTextSize>0.266667 0.044444</mrTextSize>
+        <mrDescPos>0.555556 0.625</mrDescPos>
+        <mrDescSize>0.388889 0.263889</mrDescSize>
+        <sbShotPos>0.555556 0.111111</sbShotPos>
+        <sbShotSize>0.388889 0.291667</sbShotSize>
+        <sbBoxOrigin>0 0</sbBoxOrigin>
+        <sbBoxPos>0.555556 0.543519</sbBoxPos>
+        <sbBoxMax>0.388889 0.34537</sbBoxMax>
+        <sbBadgePos>0.92963 0.125926</sbBadgePos>
+        <sbRatingPos>0.555556 0.432407</sbRatingPos>
+        <sbIconDatePos>0.555556 0.491667</sbIconDatePos>
+        <sbDatePos>0.6 0.469444</sbDatePos>
+        <sbDateSize>0.344444 0.044444</sbDateSize>
+        <boPos>0.75 0.455556</boPos>
+        <boMax>0.388889 0.688889</boMax>
+        <sysArtMax>${artMax11}</sysArtMax>
+        <sysFocusItem>${focusItem11}</sysFocusItem>
+        <bmBadgePos>${badgeBoxMeta11}</bmBadgePos>
+        <boBadgePos>${badgeBoxOnly11}</boBadgePos>
+        <boRatingPos>${ratingBoxOnly11}</boRatingPos>
+    </variables>
+    <!-- Per font size: the carousel date row (icon + date) is centred from the measured width of
+         "1995-08-22"; game help splits into two centred rows where one row doesn't fit. -->
+    <fontSize name="x-small">
+        <variables>
+            <gcIconDateX>0.427778</gcIconDateX>
+            <gcDateX>0.472222</gcDateX>
+            <gcDateW>0.5</gcDateW>
+            <glHelpAEntries>back, start, a, b</glHelpAEntries>
+            <glHelpAPos>0.5 0.955556</glHelpAPos>
+            <glHelpAOrigin>0.5 0.5</glHelpAOrigin>
+            <glHelpBScope>view</glHelpBScope>
+            <glHelpBPos>0.5 0.916667</glHelpBPos>
+            <glHelpBOrigin>0.5 0.5</glHelpBOrigin>
+            <gcHelpAEntries>back, start, a, b</gcHelpAEntries>
+            <gcHelpAPos>0.5 0.955556</gcHelpAPos>
+            <gcHelpAOrigin>0.5 0.5</gcHelpAOrigin>
+            <gcHelpBScope>view</gcHelpBScope>
+            <gcHelpBPos>0.5 0.916667</gcHelpBPos>
+            <gcHelpBOrigin>0.5 0.5</gcHelpBOrigin>
+        </variables>
+    </fontSize>
+    <fontSize name="small">
+        <variables>
+            <gcIconDateX>0.414815</gcIconDateX>
+            <gcDateX>0.459259</gcDateX>
+            <gcDateW>0.5</gcDateW>
+            <glHelpAEntries>back, start, a, b</glHelpAEntries>
+            <glHelpAPos>0.5 0.955556</glHelpAPos>
+            <glHelpAOrigin>0.5 0.5</glHelpAOrigin>
+            <glHelpBScope>view</glHelpBScope>
+            <glHelpBPos>0.5 0.916667</glHelpBPos>
+            <glHelpBOrigin>0.5 0.5</glHelpBOrigin>
+            <gcHelpAEntries>back, start, a, b</gcHelpAEntries>
+            <gcHelpAPos>0.5 0.955556</gcHelpAPos>
+            <gcHelpAOrigin>0.5 0.5</gcHelpAOrigin>
+            <gcHelpBScope>view</gcHelpBScope>
+            <gcHelpBPos>0.5 0.916667</gcHelpBPos>
+            <gcHelpBOrigin>0.5 0.5</gcHelpBOrigin>
+        </variables>
+    </fontSize>
+    <fontSize name="medium">
+        <variables>
+            <gcIconDateX>0.401852</gcIconDateX>
+            <gcDateX>0.446296</gcDateX>
+            <gcDateW>0.5</gcDateW>
+            <glHelpAEntries>back, start, a, b</glHelpAEntries>
+            <glHelpAPos>0.5 0.955556</glHelpAPos>
+            <glHelpAOrigin>0.5 0.5</glHelpAOrigin>
+            <glHelpBScope>view</glHelpBScope>
+            <glHelpBPos>0.5 0.916667</glHelpBPos>
+            <glHelpBOrigin>0.5 0.5</glHelpBOrigin>
+            <gcHelpAEntries>back, start, a, b</gcHelpAEntries>
+            <gcHelpAPos>0.5 0.955556</gcHelpAPos>
+            <gcHelpAOrigin>0.5 0.5</gcHelpAOrigin>
+            <gcHelpBScope>view</gcHelpBScope>
+            <gcHelpBPos>0.5 0.916667</gcHelpBPos>
+            <gcHelpBOrigin>0.5 0.5</gcHelpBOrigin>
+        </variables>
+    </fontSize>
+    <fontSize name="large">
+        <variables>
+            <gcIconDateX>0.383333</gcIconDateX>
+            <gcDateX>0.427778</gcDateX>
+            <gcDateW>0.5</gcDateW>
+            <glHelpAEntries>back, start, a, b</glHelpAEntries>
+            <glHelpAPos>0.5 0.955556</glHelpAPos>
+            <glHelpAOrigin>0.5 0.5</glHelpAOrigin>
+            <glHelpBScope>view</glHelpBScope>
+            <glHelpBPos>0.5 0.916667</glHelpBPos>
+            <glHelpBOrigin>0.5 0.5</glHelpBOrigin>
+            <gcHelpAEntries>back, start, a, b</gcHelpAEntries>
+            <gcHelpAPos>0.5 0.955556</gcHelpAPos>
+            <gcHelpAOrigin>0.5 0.5</gcHelpAOrigin>
+            <gcHelpBScope>view</gcHelpBScope>
+            <gcHelpBPos>0.5 0.916667</gcHelpBPos>
+            <gcHelpBOrigin>0.5 0.5</gcHelpBOrigin>
+        </variables>
+    </fontSize>
+    <fontSize name="x-large">
+        <variables>
+            <gcIconDateX>0.383333</gcIconDateX>
+            <gcDateX>0.427778</gcDateX>
+            <gcDateW>0.5</gcDateW>
+            <glHelpAEntries>back, start, a, b</glHelpAEntries>
+            <glHelpAPos>0.5 0.955556</glHelpAPos>
+            <glHelpAOrigin>0.5 0.5</glHelpAOrigin>
+            <glHelpBScope>view</glHelpBScope>
+            <glHelpBPos>0.5 0.916667</glHelpBPos>
+            <glHelpBOrigin>0.5 0.5</glHelpBOrigin>
+            <gcHelpAEntries>back, start, a, b</gcHelpAEntries>
+            <gcHelpAPos>0.5 0.955556</gcHelpAPos>
+            <gcHelpAOrigin>0.5 0.5</gcHelpAOrigin>
+            <gcHelpBScope>view</gcHelpBScope>
+            <gcHelpBPos>0.5 0.916667</gcHelpBPos>
+            <gcHelpBOrigin>0.5 0.5</gcHelpBOrigin>
+        </variables>
+    </fontSize>
+</theme>

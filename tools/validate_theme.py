@@ -11,7 +11,10 @@ transitions); element types, views and property names against THEMES.md
 (tools/themes_props.json); value types and enums; unresolved variables;
 missing files for explicit and variable paths (known systems); exactly one
 primary element per view per variant; gameselector references; empty
-variable values (ES-DE ignores those, leaving the variable undefined).
+variable values (ES-DE ignores those, leaving the variable undefined);
+helpsystem entries, and no help entry shown by two view-scope help bars.
+Runs for every aspect ratio and font size in capabilities.xml (all systems
+at the first ratio and size, a sample of systems at the others).
 """
 import json, os, re, sys, glob
 import xml.etree.ElementTree as ET
@@ -40,6 +43,8 @@ CAROUSEL_IMAGETYPES = {"marquee", "cover", "backcover", "3dbox", "physicalmedia"
 METADATA_TEXT = {"name", "description", "rating", "developer", "publisher", "genre", "players", "favorite", "completed", "kidgame", "broken", "manual", "playcount", "playtime", "controller", "altemulator", "emulator", "physicalName", "physicalNameExtension", "systemName", "systemFullname", "sourceSystemName", "sourceSystemFullname", "customCollectionNameGrouped", "customCollectionNameGames"}
 SLOTS = {"collection", "folder", "favorite", "completed", "kidgame", "broken", "controller", "altemulator", "manual", "all"}
 BADGES = SLOTS - {"all"}
+HELP_ENTRIES = {"all", "back", "start", "a", "b", "x", "y", "l", "r", "lt", "rt", "left/right", "down", "up",
+                "up/down", "up/down/left/right", "ltrt", "lr", "thumbstickclick"}
 SYSSTATUS_ICONS = {"icon_bluetooth", "icon_wifi", "icon_cellular", "icon_battery_charging", "icon_battery_low", "icon_battery_medium", "icon_battery_high", "icon_battery_full"}
 
 errors, warnings = [], []
@@ -64,8 +69,9 @@ def load(path):
 VAR = re.compile(r"\$\{([^}]+)\}")
 
 class Ctx:
-    def __init__(self, variant, scheme, system, sysname, known, fontsize="small", transitions=()):
+    def __init__(self, variant, scheme, system, sysname, known, fontsize="small", transitions=(), aspect="16:9"):
         self.variant, self.scheme, self.system, self.known = variant, scheme, system, known
+        self.aspect = aspect
         self.fontsize, self.transitions = fontsize, set(transitions)
         self.variant_transitions = []
         self.vars = {"system.theme": system, "system.name": system, "system.fullName": sysname}
@@ -148,7 +154,7 @@ def process_block(node, path, ctx):
         if ctx.variant in names or "all" in names:
             process_block(var, path, ctx)
     for ar in node.findall("aspectRatio"):
-        if "16:9" in split_names(ar.get("name")):
+        if ctx.aspect in split_names(ar.get("name")):
             process_block(ar, path, ctx)
     for c in node:
         if c.tag not in ("variables", "colorScheme", "include", "view", "variant", "aspectRatio", "fontSize", "language", "transitions"):
@@ -191,7 +197,7 @@ def parse_view(view, path, ctx):
 FLOAT = r"-?\d+(\.\d+)?"
 def check_value(el, name, prop, val, raw, path, ctx):
     t = TYPES[el].get(prop.split("#")[0])
-    where = f"[{ctx.variant} / {ctx.scheme}] {el}.{name}.{prop}"
+    where = f"[{ctx.aspect} {ctx.fontsize} {ctx.variant} / {ctx.scheme}] {el}.{name}.{prop}"
     if "${" in val:
         return  # reported as missing variable
     if val == "" and t != "STRING":
@@ -229,6 +235,8 @@ def check_value(el, name, prop, val, raw, path, ctx):
         err(f"{where}: bad text metadata '{val}'")
     if p == "metadata" and el == "datetime" and val not in ("releasedate", "lastplayed"):
         err(f"{where}: bad datetime metadata '{val}'")
+    if p == "entries" and el == "helpsystem" and any(v not in HELP_ENTRIES for v in split_names(val)):
+        err(f"{where}: bad help entries '{val}'")
     if p == "slots" and any(v not in SLOTS for v in split_names(val)):
         err(f"{where}: bad slots '{val}'")
     if p == "customBadgeIcon" and prop.split("#")[1] not in BADGES:
@@ -262,6 +270,14 @@ def check_ctx(ctx):
                 err(f"[{ctx.variant}] text.{name}: metadata in system view without gameselector")
             if vn == "gamelist" and el == "text" and "systemdata" in props:
                 err(f"[{ctx.variant}] text.{name}: systemdata is system view only")
+        shown = {}
+        for (el, name), props in elements.items():
+            if el != "helpsystem" or "scope" not in props or props["scope"][1] not in ("view", "shared"):
+                continue
+            for e in split_names(props.get("entries", ("", "all"))[1]):
+                if e in shown:
+                    err(f"[{ctx.aspect} {ctx.fontsize} {ctx.variant}] {vn}: help entry '{e}' in both {shown[e]} and {name}")
+                shown[e] = name
     for m in sorted(ctx.missing_vars):
         err(f"[{ctx.variant} / {ctx.scheme} / {ctx.system}] unresolved variable {m}")
 
@@ -312,13 +328,17 @@ def main():
         variants = [v for v in variants if any(v.startswith(o) for o in only)]
     combos = 0
     sample = ["snes", "psx", "auto-allgames", "moonlight", "gb", "arcade"]
-    for fsz in fontsizes or ["small"]:
-        # every system at the first font size, a sample at the others
-        syslist = systems if fsz == (fontsizes or ["small"])[0] else sample
+    aspects = [a.text for a in cap.findall("aspectRatio")] or ["16:9"]
+    fontsizes = fontsizes or ["small"]
+    base_fs = "small" if "small" in fontsizes else fontsizes[0]
+    for ar in aspects:
+      for fsz in fontsizes:
+        # every system at the first ratio and the base font size, a sample everywhere else
+        syslist = systems if (ar == aspects[0] and fsz == base_fs) else sample
         for v in variants:
             for s in schemes:
                 for sysid in syslist + ["my-custom-system"]:
-                    ctx = Ctx(v, s, sysid, names.get(sysid, "My Custom System"), sysid in names, fsz, transitions)
+                    ctx = Ctx(v, s, sysid, names.get(sysid, "My Custom System"), sysid in names, fsz, transitions, ar)
                     parse_file(os.path.join(ROOT, "theme.xml"), ctx)
                     check_ctx(ctx)
                     if len(ctx.variant_transitions) != 1:
@@ -332,7 +352,7 @@ def main():
                 seen.add(x); out.append(x)
         return out
     e, w = dedup(errors), dedup(warnings)
-    print(f"checked {combos} font size x variant x scheme x system combinations")
+    print(f"checked {combos} aspect ratio x font size x variant x scheme x system combinations")
     print(f"{len(e)} error(s), {len(w)} warning(s)")
     for x in e[:200]:
         print("ERROR", x)

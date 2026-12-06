@@ -8,29 +8,50 @@
 <theme>
     <colorScheme name="logo-color-blur, logo-color-color, logo-media-blur, logo-media-color, logo-oled">
         <variables>
-            <!-- Artwork. List: art fits 624x154. Focus: carousel item 624x154, centred on the screen. -->
+            <!-- Artwork. List: art fits 624x154 on 16:9. Focus: carousel item 624x154, centred on the screen.
+                 Per screen: 169 = 16:9, XL = 16:9 at Extra Large (half-width list), 43 = 4:3, 11 = 1:1.
+                 core/geo-*.xml picks the set for the current screen. -->
             <artKind>logo</artKind>
-            <artMaxSize>0.325 0.142593</artMaxSize>
-            <artPosList>0.7 0.455556</artPosList>
-            <focusItemSize>0.325 0.142593</focusItemSize>
+            <artMax169>0.325 0.142593</artMax169>
+            <focusItem169>0.325 0.142593</focusItem169>
+            <artMaxXL>0.325 0.142593</artMaxXL>
+            <artMax43>0.333333 0.109687</artMax43>
+            <focusItem43>0.309524 0.101852</focusItem43>
+            <artMax11>0.388889 0.095976</artMax11>
+            <focusItem11>0.330159 0.081481</focusItem11>
+            <artListY>0.455556</artListY>
         </variables>
     </colorScheme>
     <colorScheme name="controller-color-blur, controller-color-color, controller-media-blur, controller-media-color, controller-oled">
         <variables>
-            <!-- Artwork. List: art fits 720x528. Focus: carousel item 720x528, centred on the screen. -->
+            <!-- Artwork. List: art fits 720x528 on 16:9. Focus: carousel item 720x528, centred on the screen.
+                 Per screen: 169 = 16:9, XL = 16:9 at Extra Large (half-width list), 43 = 4:3, 11 = 1:1.
+                 core/geo-*.xml picks the set for the current screen. -->
             <artKind>controller</artKind>
-            <artMaxSize>0.375 0.488889</artMaxSize>
-            <artPosList>0.7 0.455556</artPosList>
-            <focusItemSize>0.375 0.488889</focusItemSize>
+            <artMax169>0.375 0.488889</artMax169>
+            <focusItem169>0.375 0.488889</focusItem169>
+            <artMaxXL>0.375 0.488889</artMaxXL>
+            <artMax43>0.333333 0.325926</artMax43>
+            <focusItem43>0.357143 0.349206</focusItem43>
+            <artMax11>0.388889 0.285185</artMax11>
+            <focusItem11>0.380952 0.279365</focusItem11>
+            <artListY>0.455556</artListY>
         </variables>
     </colorScheme>
     <colorScheme name="console-color-blur, console-color-color, console-media-blur, console-media-color, console-oled">
         <variables>
-            <!-- Artwork. List: art fits 796x796. Focus: carousel item 696x696, centred on the screen. -->
+            <!-- Artwork. List: art fits 796x796 on 16:9. Focus: carousel item 696x696, centred on the screen.
+                 Per screen: 169 = 16:9, XL = 16:9 at Extra Large (half-width list), 43 = 4:3, 11 = 1:1.
+                 core/geo-*.xml picks the set for the current screen. -->
             <artKind>console</artKind>
-            <artMaxSize>0.414583 0.737037</artMaxSize>
-            <artPosList>0.7 0.439815</artPosList>
-            <focusItemSize>0.3625 0.644444</focusItemSize>
+            <artMax169>0.414583 0.737037</artMax169>
+            <focusItem169>0.3625 0.644444</focusItem169>
+            <artMaxXL>0.375 0.666667</artMaxXL>
+            <artMax43>0.333333 0.444444</artMax43>
+            <focusItem43>0.345238 0.460317</focusItem43>
+            <artMax11>0.388889 0.388889</artMax11>
+            <focusItem11>0.368254 0.368254</focusItem11>
+            <artListY>0.439815</artListY>
         </variables>
     </colorScheme>
     <colorScheme name="logo-color-blur, logo-color-color, logo-media-blur, logo-media-color, logo-oled, controller-color-blur, controller-color-color, controller-media-blur, controller-media-color, controller-oled, console-color-blur, console-color-color, console-media-blur, console-media-color, console-oled">

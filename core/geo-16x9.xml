@@ -1,0 +1,161 @@
+<!-- Screen geometry for 16:9 (1920 x 1080): positions and sizes that depend on the screen width.
+     ES-DE measures x and widths as fractions of the screen width, so each aspect ratio has its own file.
+     Included from theme.xml (inside <aspectRatio>) before the layouts that read these variables.
+     Margins: 120 px; list 528 px in a 768 px black bar. -->
+<theme>
+    <variables>
+        <clockPos>0.0625 0.044444</clockPos>
+        <statusPos>0.9375 0.044444</statusPos>
+        <helpSpacing>0.0125</helpSpacing>
+        <helpIconSpacing>0.004167</helpIconSpacing>
+        <menuHelpPos>0.0625 0.955556</menuHelpPos>
+        <menuHelpOrigin>0 0.5</menuHelpOrigin>
+        <sysHelpPos>0.0625 0.955556</sysHelpPos>
+        <sysHelpOrigin>0 0.5</sysHelpOrigin>
+        <glHelpAEntries>back, start, a, b</glHelpAEntries>
+        <glHelpAPos>0.0625 0.955556</glHelpAPos>
+        <glHelpAOrigin>0 0.5</glHelpAOrigin>
+        <glHelpBScope>view</glHelpBScope>
+        <glHelpBPos>0.9375 0.955556</glHelpBPos>
+        <glHelpBOrigin>1 0.5</glHelpBOrigin>
+        <gcHelpAEntries>back, start, a, b, x, y, left/right, thumbstickclick</gcHelpAEntries>
+        <gcHelpAPos>0.0625 0.955556</gcHelpAPos>
+        <gcHelpAOrigin>0 0.5</gcHelpAOrigin>
+        <gcHelpBScope>none</gcHelpBScope>
+        <gcHelpBPos>0.9375 0.955556</gcHelpBPos>
+        <gcHelpBOrigin>1 0.5</gcHelpBOrigin>
+        <carItemSize>0.2 0.355556</carItemSize>
+        <carMaxItems>4.444444</carMaxItems>
+        <carSelMargins>0.0375 0.0375</carSelMargins>
+        <carOffset>-0.175</carOffset>
+        <carTextX>0.1875</carTextX>
+        <scNameW>0.5</scNameW>
+        <gcNameW>0.625</gcNameW>
+        <carAlign>left</carAlign>
+        <gcRatingOrigin>0 0</gcRatingOrigin>
+        <gcRatingX>0.1875</gcRatingX>
+        <gcBadgeOrigin>1 0.5</gcBadgeOrigin>
+        <gcBadgeSize>0.0375 0.03</gcBadgeSize>
+        <gcBadgeMargin>0.004167 -1</gcBadgeMargin>
+        <gcBadgeFav>./icons/glyph-favorite.svg</gcBadgeFav>
+        <gcBadgeDone>./icons/glyph-completed.svg</gcBadgeDone>
+        <gcBadgePos>0.18125 ${carBadgeY}</gcBadgePos>
+        <gcIconDateX>0.1875</gcIconDateX>
+        <gcDateX>0.2125</gcDateX>
+        <gcDateW>0.3</gcDateW>
+        <slListBarColor>000000FF</slListBarColor>
+        <slFieldPos>0.4 0</slFieldPos>
+        <slFieldSize>0.6 1</slFieldSize>
+        <slMediaPos>0.7 0.5</slMediaPos>
+        <slMediaCrop>0.6 1</slMediaCrop>
+        <slArtX>0.7</slArtX>
+        <slFallbackPos>0.7 0.455556</slFallbackPos>
+        <slFallbackSize>0.475 0.688889</slFallbackSize>
+        <slListPos>0.0625 0.111111</slListPos>
+        <slListSize>0.275 0.755556</slListSize>
+        <slInfoPos>0.7 0.844444</slInfoPos>
+        <glTintPos>0.4 0</glTintPos>
+        <glTintSize>0.6 1</glTintSize>
+        <glBarColor>000000FF</glBarColor>
+        <glSoftPos>0.7 0.5</glSoftPos>
+        <glLogoPos>0.0625 0.155556</glLogoPos>
+        <glLogoMax>0.203125 0.088889</glLogoMax>
+        <glFallbackSize>0.275 0.088889</glFallbackSize>
+        <glListPos>0.0625 0.266667</glListPos>
+        <glListSize>0.275 0.577778</glListSize>
+        <glBadgeSize>0.11875 0.044444</glBadgeSize>
+        <glBadgeMargin>0.00625 -1</glBadgeMargin>
+        <iconSize>0.0125 0.022222</iconSize>
+        <smShotPos>0.4625 0.111111</smShotPos>
+        <smShotSize>0.4 0.533333</smShotSize>
+        <smBadgePos>0.854167 0.125926</smBadgePos>
+        <bmBoxPos>0.4625 0.644444</bmBoxPos>
+        <bmBoxMax>0.4 0.533333</bmBoxMax>
+        <mrRatingPos>0.4625 0.674074</mrRatingPos>
+        <mrIconDatePos>0.4625 0.733333</mrIconDatePos>
+        <mrIconPlayersPos>0.4625 0.777778</mrIconPlayersPos>
+        <mrIconPlaytimePos>0.4625 0.822222</mrIconPlaytimePos>
+        <mrDatePos>0.4875 0.711111</mrDatePos>
+        <mrPlayersPos>0.4875 0.755556</mrPlayersPos>
+        <mrPlaytimePos>0.4875 0.8</mrPlaytimePos>
+        <mrTextSize>0.15 0.044444</mrTextSize>
+        <mrDescPos>0.65 0.666667</mrDescPos>
+        <mrDescSize>0.2875 0.222222</mrDescSize>
+        <sbShotPos>0.5375 0.111111</sbShotPos>
+        <sbShotSize>0.4 0.533333</sbShotSize>
+        <sbBoxOrigin>0 1</sbBoxOrigin>
+        <sbBoxPos>0.4625 0.888889</sbBoxPos>
+        <sbBoxMax>0.2875 0.533333</sbBoxMax>
+        <sbBadgePos>0.929167 0.125926</sbBadgePos>
+        <sbRatingPos>0.775 0.807407</sbRatingPos>
+        <sbIconDatePos>0.775 0.866667</sbIconDatePos>
+        <sbDatePos>0.8 0.844444</sbDatePos>
+        <sbDateSize>0.1375 0.044444</sbDateSize>
+        <boPos>0.7 0.455556</boPos>
+        <boMax>0.475 0.688889</boMax>
+        <sysArtMax>${artMax169}</sysArtMax>
+        <sysFocusItem>${focusItem169}</sysFocusItem>
+        <bmBadgePos>${badgeBoxMeta}</bmBadgePos>
+        <boBadgePos>${badgeBoxOnly}</boBadgePos>
+        <boRatingPos>${ratingBoxOnly}</boRatingPos>
+    </variables>
+    <!-- Extra Large: titles are 2x, so the list goes to half the width (120 px margins, media area 1080-1800) and the background spans the screen, as on 4:3. -->
+    <fontSize name="x-large">
+        <variables>
+            <slListBarColor>00000000</slListBarColor>
+            <slFieldPos>0 0</slFieldPos>
+            <slFieldSize>1 1</slFieldSize>
+            <slMediaPos>0.5 0.5</slMediaPos>
+            <slMediaCrop>1 1</slMediaCrop>
+            <slArtX>0.75</slArtX>
+            <slFallbackPos>0.75 0.455556</slFallbackPos>
+            <slFallbackSize>0.375 0.688889</slFallbackSize>
+            <slListPos>0.0625 0.111111</slListPos>
+            <slListSize>0.375 0.755556</slListSize>
+            <slInfoPos>0.75 0.844444</slInfoPos>
+            <glTintPos>0 0</glTintPos>
+            <glTintSize>1 1</glTintSize>
+            <glBarColor>00000000</glBarColor>
+            <glSoftPos>0.5 0.5</glSoftPos>
+            <glLogoPos>0.0625 0.155556</glLogoPos>
+            <glLogoMax>0.203125 0.088889</glLogoMax>
+            <glFallbackSize>0.375 0.088889</glFallbackSize>
+            <glListPos>0.0625 0.266667</glListPos>
+            <glListSize>0.375 0.577778</glListSize>
+            <glBadgeSize>0.11875 0.044444</glBadgeSize>
+            <glBadgeMargin>0.00625 -1</glBadgeMargin>
+            <iconSize>0.0125 0.022222</iconSize>
+            <smShotPos>0.5625 0.111111</smShotPos>
+            <smShotSize>0.3 0.4</smShotSize>
+            <smBadgePos>0.854167 0.125926</smBadgePos>
+            <bmBoxPos>0.5625 0.511111</bmBoxPos>
+            <bmBoxMax>0.3 0.4</bmBoxMax>
+            <mrRatingPos>0.5625 0.540741</mrRatingPos>
+            <mrIconDatePos>0.5625 0.6</mrIconDatePos>
+            <mrIconPlayersPos>0.5625 0.644444</mrIconPlayersPos>
+            <mrIconPlaytimePos>0.5625 0.688889</mrIconPlaytimePos>
+            <mrDatePos>0.5875 0.577778</mrDatePos>
+            <mrPlayersPos>0.5875 0.622222</mrPlayersPos>
+            <mrPlaytimePos>0.5875 0.666667</mrPlaytimePos>
+            <mrTextSize>0.15 0.044444</mrTextSize>
+            <mrDescPos>0.5625 0.733333</mrDescPos>
+            <mrDescSize>0.3 0.155556</mrDescSize>
+            <sbShotPos>0.5625 0.111111</sbShotPos>
+            <sbShotSize>0.3 0.4</sbShotSize>
+            <sbBoxOrigin>0 0</sbBoxOrigin>
+            <sbBoxPos>0.5625 0.651852</sbBoxPos>
+            <sbBoxMax>0.375 0.237037</sbBoxMax>
+            <sbBadgePos>0.854167 0.125926</sbBadgePos>
+            <sbRatingPos>0.5625 0.540741</sbRatingPos>
+            <sbIconDatePos>0.5625 0.6</sbIconDatePos>
+            <sbDatePos>0.5875 0.577778</sbDatePos>
+            <sbDateSize>0.35 0.044444</sbDateSize>
+            <boPos>0.75 0.455556</boPos>
+            <boMax>0.375 0.688889</boMax>
+            <sysArtMax>${artMaxXL}</sysArtMax>
+            <bmBadgePos>${badgeBoxMetaXL}</bmBadgePos>
+            <boBadgePos>${badgeBoxOnlyXL}</boBadgePos>
+            <boRatingPos>${ratingBoxOnlyXL}</boRatingPos>
+        </variables>
+    </fontSize>
+</theme>

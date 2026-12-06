@@ -1,11 +1,13 @@
 <!-- Game view, shared by the four list-based game layouts:
-     immersive background in the content field, black list bar, system logo, text list. -->
+     immersive background in the content field, black list bar, system logo, text list, help bars.
+     4:3, 1:1 and 16:9 at Extra Large: list in the left half, no black bar, background across the
+     whole screen. Positions come from geo-*.xml. -->
 <theme>
     <include>./immersive-gamelist-field.xml</include>
     <view name="gamelist">
         <image name="tint">
-            <pos>0.4 0</pos>
-            <size>0.6 1</size>
+            <pos>${glTintPos}</pos>
+            <size>${glTintSize}</size>
             <path>${pixel}</path>
             <color>${gameTint}</color>
             <zIndex>0</zIndex>
@@ -14,24 +16,24 @@
             <pos>0 0</pos>
             <size>0.4 1</size>
             <path>${pixel}</path>
-            <color>000000FF</color>
+            <color>${glBarColor}</color>
             <zIndex>20</zIndex>
         </image>
         <image name="listLogo">
             <origin>0 0.5</origin>
-            <pos>0.0625 0.155556</pos>
-            <maxSize>0.203125 0.088889</maxSize>
+            <pos>${glLogoPos}</pos>
+            <maxSize>${glLogoMax}</maxSize>
             <path>./../systems/art/logo/${system.theme}.webp</path>
             <interpolation>linear</interpolation>
             <zIndex>21</zIndex>
         </image>
         <text name="listLogoFallback">
             <origin>0 0.5</origin>
-            <pos>0.0625 0.155556</pos>
-            <size>0.275 0.088889</size>
+            <pos>${glLogoPos}</pos>
+            <size>${glFallbackSize}</size>
             <text>${system.fullName}</text>
             <fontPath>${fontDisplay}</fontPath>
-            <fontSize>${fs48}</fontSize>
+            <fontSize>${fs48fixed}</fontSize>
             <letterCase>uppercase</letterCase>
             <color>${white}</color>
             <opacity>${nameTextOpacity}</opacity>
@@ -39,10 +41,10 @@
         </text>
         <!-- 13 rows of 48 px from y 288 -->
         <textlist name="gamelist">
-            <pos>0.0625 0.266667</pos>
-            <size>0.275 0.577778</size>
+            <pos>${glListPos}</pos>
+            <size>${glListSize}</size>
             <fontPath>${fontLight}</fontPath>
-            <fontSize>${fs28}</fontSize>
+            <fontSize>${fsList}</fontSize>
             <lineSpacing>1.714286</lineSpacing>
             <horizontalAlignment>left</horizontalAlignment>
             <primaryColor>${white35}</primaryColor>
@@ -61,12 +63,12 @@
              Position is set per layout. -->
         <badges name="badges">
             <origin>1 0</origin>
-            <size>0.11875 0.044444</size>
+            <size>${glBadgeSize}</size>
             <horizontalAlignment>right</horizontalAlignment>
             <direction>row</direction>
             <lines>1</lines>
             <itemsPerLine>4</itemsPerLine>
-            <itemMargin>0.00625 -1</itemMargin>
+            <itemMargin>${glBadgeMargin}</itemMargin>
             <slots>favorite, completed, collection, folder</slots>
             <customBadgeIcon badge="favorite">./icons/badge-favorite.svg</customBadgeIcon>
             <customBadgeIcon badge="completed">./icons/badge-completed.svg</customBadgeIcon>
@@ -83,5 +85,31 @@
             <interpolation>linear</interpolation>
             <zIndex>45</zIndex>
         </rating>
+        <!-- Help. 16:9: Options / Menu / Select / Back from the left margin, View media / Favorites /
+             System / Random right-aligned to the right margin. 4:3 / 1:1: centred, one row or two (geo-*.xml). -->
+        <helpsystem name="helpA">
+            <origin>${glHelpAOrigin}</origin>
+            <pos>${glHelpAPos}</pos>
+            <entries>${glHelpAEntries}</entries>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>view</scope>
+        </helpsystem>
+        <helpsystem name="helpB">
+            <origin>${glHelpBOrigin}</origin>
+            <pos>${glHelpBPos}</pos>
+            <entries>x, y, left/right, thumbstickclick</entries>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>${glHelpBScope}</scope>
+        </helpsystem>
     </view>
 </theme>

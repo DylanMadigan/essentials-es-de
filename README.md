@@ -1,7 +1,7 @@
 # Essentials (ES-DE Version)
 
 A clean, colour-led theme for [ES-DE](https://es-de.org/), built for 16:9 handhelds like the
-AYN Odin 2 Portal. Every system gets its own colour, every game gets a blurred backdrop from its own
+AYN Odin 2 Portal, with layouts for 4:3 and 1:1 screens too. Every system gets its own colour, every game gets a blurred backdrop from its own
 screenshot, and you choose how you move through it all: a list, one system at a time, or a carousel.
 
 Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de) and
@@ -12,17 +12,53 @@ Built from [Art Book Next](https://github.com/anthonycaccese/art-book-next-es-de
 ## Preview
 
 <p>
-  Any System view can be combined with any game view.
+  Any system view can be combined with any game view. Each pair below is one system view and one game
+  view as they appear together under one colour scheme.
   <br>
   <br>
-  <img src="resources/previews/1-Essentials_List-Any_Logo-Colour-Any.png" width="100%">
-  <img src="resources/previews/2-Essentials_Any-Screenshot%20%2B%20Box_Any-Any-Soft.png" width="100%">
+  <b>List with Box + Meta · Logo + Color || Blur</b>
   <br>
-  <img src="resources/previews/3-Essentials_Carousel-Any_Console-Colour-Off.png" width="100%">
-  <img src="resources/previews/4-Essentials_Any-Carousel_Any-Any-Off.png" width="100%">
+  <img src="resources/previews/01-Essentials_System_List_Logo-Color.png" width="100%">
+  <img src="resources/previews/02-Essentials_Game_Box-Meta_Blur.png" width="100%">
   <br>
-  <img src="resources/previews/5-Essentials_Focus-Any_Controller-Random%20media-Any.png" width="100%">
-  <img src="resources/previews/6-Essentials_Any-Screenshot%20%2B%20Metadata_Any-Any-Soft.png" width="100%"><br>
+  <br>
+  <b>Focus with Screen + Meta · Controller + Media || Color</b>
+  <br>
+  <img src="resources/previews/03-Essentials_System_Focus_Controller-Media.png" width="100%">
+  <img src="resources/previews/04-Essentials_Game_Screen-Meta_Color.png" width="100%">
+  <br>
+  <br>
+  <b>List with Box · Console + Media || Blur</b>
+  <br>
+  <img src="resources/previews/05-Essentials_System_List_Console-Media.png" width="100%">
+  <img src="resources/previews/06-Essentials_Game_Box_Blur.png" width="100%">
+  <br>
+  <br>
+  <b>Focus with Screen + Box · Logo + OLED</b>
+  <br>
+  <img src="resources/previews/07-Essentials_System_Focus_Logo-OLED.png" width="100%">
+  <img src="resources/previews/08-Essentials_Game_Screen-Box_OLED.png" width="100%">
+  <br>
+  <br>
+  <b>Carousel with Carousel · Console + Color || Color</b>
+  <br>
+  <img src="resources/previews/09-Essentials_System_Carousel_Console-Color.png" width="100%">
+  <img src="resources/previews/10-Essentials_Game_Carousel_Color.png" width="100%">
+  <br>
+  <br>
+  <b>4:3 screens: List with Screen + Meta · Logo + Color || Blur</b>
+  <br>
+  Tip! Regardless of your screen size, you can use 4:3 for a more immersive list-mode, or a centered carousel.
+  <br>
+  <img src="resources/previews/11-Essentials_System_List_Logo-Color_4x3.png" width="49%">
+  <img src="resources/previews/12-Essentials_Game_Screen-Meta_Blur_4x3.png" width="49%">
+  <img src="resources/previews/13-Essentials_System_Carousel_Logo-Color_4x3.png" width="49%">
+  <img src="resources/previews/14-Essentials_Game_Carousel_Blur_4x3.png" width="49%">
+  <br>
+  <br>
+  <b>Menu structure</b>
+  <br>
+  <img src="resources/previews/15-Essentials_Menu-Structure.png" width="100%">
 </p>
 
 ## Configuration options
@@ -52,10 +88,31 @@ Both menus use the same pattern: the part before `||` is the system view, the pa
     `Color` (a dark shade of the system color)
   - **OLED** (`Logo + OLED`, `Controller + OLED`, `Console + OLED`): true black behind every system and
     game view, with floating art on the system carousel
-- `Theme Font Size`: `Small` (the default), `Medium` or `Large`. List rows grow with the text.
+- `Theme Font Size`: five sizes. List rows grow with the text.
+  - `Extra Small` (0.8x), `Small` (the default, the size the layouts were drawn at), `Medium` (1.2x)
+    and `Large` (1.5x) scale all the text.
+  - `Extra Large` makes only the system and game titles 2x (list rows and the carousel name). The help
+    prompts, metadata, description, clock and status stay at the Large size. On 16:9 the list moves to
+    half the width so the bigger titles have room, as on 4:3.
+  - The Bebas Neue name shown for systems without artwork keeps its size at every setting.
 - `Theme Transitions`: leave on `Automatic`. List and Carousel switch between systems instantly;
   Focus fades the background while the artwork slides.
-- `Theme Aspect Ratio`: 16:9.
+- `Theme Aspect Ratio`: `16:9`, `4:3` or `1:1`. ES-DE picks the closest one for your screen
+  automatically, or you can set it here.
+  - **16:9**: the list sits in a black bar on the left, the media beside it.
+  - **4:3** and **1:1**: the list takes the left half of the screen and the background (system colour,
+    random media, game tint, blur or black) spans the whole width. Screenshots and boxes are stacked above
+    their metadata, and the carousels centre the selected item. Margins are 120 px on 4:3 and 60 px on 1:1.
+
+### Status and help bars
+
+- The clock sits at the top-left margin and the system status (Bluetooth, Wi-Fi, cellular, battery,
+  whichever you've switched on) is right-aligned to the top-right margin.
+- System view: Menu, Select, Choose and Random, from the left margin (centred in Focus).
+- Game lists: Options, Menu, Select and Back on the left; View media, Favorites, System and Random on
+  the right. The game carousel shows all eight in one bar.
+- On 4:3 and 1:1 the help is centred, in two rows where one doesn't fit.
+- Menus, including the on-screen keyboard, keep their own full set of prompts.
 
 ## Installation
 

@@ -1,10 +1,11 @@
-<!-- Box + Metadata: box contained in 768x576, anchored bottom-left at (888, 696). -->
+<!-- Box + Metadata: box contained in 768x576, anchored bottom-left at (888, 696) on 16:9; on narrower
+     screens in the same rectangle as the Screen + Meta screenshot. -->
 <theme>
     <view name="gamelist">
         <image name="box">
             <origin>0 1</origin>
-            <pos>0.4625 0.644444</pos>
-            <maxSize>0.4 0.533333</maxSize>
+            <pos>${bmBoxPos}</pos>
+            <maxSize>${bmBoxMax}</maxSize>
             <imageType>cover, 3dbox, physicalmedia</imageType>
             <cornerRadius>0.004167</cornerRadius>
             <interpolation>linear</interpolation>
@@ -13,7 +14,7 @@
         </image>
         <!-- top-right of this system's typical cover shape (baked per system) -->
         <badges name="badges">
-            <pos>${badgeBoxMeta}</pos>
+            <pos>${bmBadgePos}</pos>
         </badges>
     </view>
 </theme>

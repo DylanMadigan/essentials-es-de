@@ -1,10 +1,11 @@
 <!-- Blur background: the game screenshot (fallback title screen, then fan art),
-     zoomed 2x with linear filtering, shaded top to bottom. Opacity 0 (Color / OLED) disables it. -->
+     zoomed 2x with linear filtering, shaded top to bottom. Centred on the content field
+     on 16:9 and on the whole screen where the list is half the width (geo-*.xml). Opacity 0 (Color / OLED) disables it. -->
 <theme>
     <view name="gamelist">
         <image name="soft">
             <origin>0.5 0.5</origin>
-            <pos>0.7 0.5</pos>
+            <pos>${glSoftPos}</pos>
             <cropSize>2 2</cropSize>
             <imageType>screenshot, titlescreen, fanart</imageType>
             <interpolation>linear</interpolation>

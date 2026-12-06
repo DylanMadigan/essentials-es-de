@@ -1,4 +1,6 @@
-<!-- System view, List navigation: 768 px list bar + content field (888-1800 x 120-960). -->
+<!-- System view, List navigation. 16:9: 768 px black list bar + content field (888-1800 x 120-960).
+     4:3, 1:1 and 16:9 at Extra Large: list in the left half, background across the whole screen,
+     art and info line centred in the media area. Positions come from geo-*.xml. -->
 <theme>
     <include>./sys-common.xml</include>
     <view name="system">
@@ -6,13 +8,13 @@
         <image name="art">
             <origin>0.5 0.5</origin>
             <path>./../systems/art/${artKind}/${system.theme}.webp</path>
-            <maxSize>${artMaxSize}</maxSize>
+            <maxSize>${sysArtMax}</maxSize>
             <interpolation>linear</interpolation>
             <zIndex>5</zIndex>
         </image>
         <!-- Unknown / custom systems: name in Bebas Neue (hidden for known systems) -->
         <text name="nameFallback">
-            <size>0.475 0.688889</size>
+            <size>${slFallbackSize}</size>
             <origin>0.5 0.5</origin>
             <text>${system.fullName}</text>
             <fontPath>${fontDisplay}</fontPath>
@@ -27,10 +29,10 @@
         </text>
         <!-- Text list (rows of 48 px from y 120, 17 rows) -->
         <textlist name="systemlist">
-            <pos>0.0625 0.111111</pos>
-            <size>0.275 0.755556</size>
+            <pos>${slListPos}</pos>
+            <size>${slListSize}</size>
             <fontPath>${fontLight}</fontPath>
-            <fontSize>${fs28}</fontSize>
+            <fontSize>${fsList}</fontSize>
             <lineSpacing>1.714286</lineSpacing>
             <horizontalAlignment>left</horizontalAlignment>
             <letterCase>none</letterCase>
@@ -47,28 +49,28 @@
             <pos>0 0</pos>
             <size>0.4 1</size>
             <path>${pixel}</path>
-            <color>000000FF</color>
+            <color>${slListBarColor}</color>
             <zIndex>20</zIndex>
         </image>
         <image name="field">
-            <pos>0.4 0</pos>
-            <size>0.6 1</size>
+            <pos>${slFieldPos}</pos>
+            <size>${slFieldSize}</size>
         </image>
         <image name="randomMedia">
-            <pos>0.7 0.5</pos>
-            <cropSize>0.6 1</cropSize>
+            <pos>${slMediaPos}</pos>
+            <cropSize>${slMediaCrop}</cropSize>
         </image>
         <image name="art">
-            <pos>${artPosList}</pos>
+            <pos>${slArtX} ${artListY}</pos>
         </image>
         <text name="nameFallback">
-            <pos>0.7 0.455556</pos>
+            <pos>${slFallbackPos}</pos>
         </text>
         <text name="infoYears">
-            <pos>0.7 0.844444</pos>
+            <pos>${slInfoPos}</pos>
         </text>
         <text name="infoCount">
-            <pos>0.7 0.844444</pos>
+            <pos>${slInfoPos}</pos>
         </text>
     </view>
 </theme>

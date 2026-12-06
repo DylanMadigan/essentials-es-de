@@ -1,9 +1,10 @@
-<!-- Screenshot + Metadata: screenshot (becomes video) 768x576 at (888, 120). -->
+<!-- Screenshot + Metadata: screenshot (becomes video) 768x576 at (888, 120) on 16:9; on narrower
+     screens it fills the media area's width (4:3 shape) with the metadata stacked under it. -->
 <theme>
     <view name="gamelist">
         <video name="screenshot">
-            <pos>0.4625 0.111111</pos>
-            <size>0.4 0.533333</size>
+            <pos>${smShotPos}</pos>
+            <size>${smShotSize}</size>
             <imageType>screenshot, titlescreen</imageType>
             <delay>2</delay>
             <fadeInType>transparent</fadeInType>
@@ -12,7 +13,7 @@
             <zIndex>30</zIndex>
         </video>
         <badges name="badges">
-            <pos>0.854167 0.125926</pos>
+            <pos>${smBadgePos}</pos>
         </badges>
     </view>
 </theme>

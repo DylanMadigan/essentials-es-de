@@ -1,5 +1,6 @@
 <!-- System view, Carousel navigation. Selected tile 528 px, others 384 px, gap 48,
-     all resting on the same floor as the game carousel (y 672), selected item at x 360.
+     all resting on the same floor as the game carousel (y 672). 16:9: selected item at x 360,
+     text left-aligned under it. 4:3 / 1:1: selected item centred, text centred (geo-*.xml).
      Background = system tint (Color), blurred random game media (Media) or black (OLED). -->
 <theme>
     <include>./immersive-system.xml</include>
@@ -22,11 +23,11 @@
             <staticImage>./../systems/${tileSet}/${artKind}/${system.theme}.webp</staticImage>
             <imageFit>contain</imageFit>
             <imageInterpolation>linear</imageInterpolation>
-            <itemSize>0.2 0.355556</itemSize>
+            <itemSize>${carItemSize}</itemSize>
             <itemScale>1.375</itemScale>
-            <maxItemCount>4.444444</maxItemCount>
-            <selectedItemMargins>0.0375 0.0375</selectedItemMargins>
-            <horizontalOffset>-0.175</horizontalOffset>
+            <maxItemCount>${carMaxItems}</maxItemCount>
+            <selectedItemMargins>${carSelMargins}</selectedItemMargins>
+            <horizontalOffset>${carOffset}</horizontalOffset>
             <itemVerticalAlignment>bottom</itemVerticalAlignment>
             <itemStacking>centered</itemStacking>
             <unfocusedItemOpacity>1</unfocusedItemOpacity>
@@ -44,32 +45,48 @@
         </carousel>
         <!-- Selected system only: name, years, game count under the focused tile -->
         <text name="carName">
-            <pos>0.1875 0.666667</pos>
-            <size>0.5 0.044444</size>
+            <pos>${carTextX} ${carNameY}</pos>
+            <size>${scNameW} ${carNameH}</size>
             <systemdata>fullname</systemdata>
             <fontPath>${fontMedium}</fontPath>
-            <fontSize>${fs36}</fontSize>
+            <fontSize>${fsName}</fontSize>
+            <horizontalAlignment>${carAlign}</horizontalAlignment>
             <color>${white}</color>
             <zIndex>60</zIndex>
         </text>
         <text name="carYears">
-            <pos>0.1875 0.711111</pos>
-            <size>0.5 0.044444</size>
+            <pos>${carTextX} ${carRow2Y}</pos>
+            <size>${scNameW} 0.044444</size>
             <text>${sysYearsPlain}</text>
             <fontPath>${fontLight}</fontPath>
             <fontSize>${fs28}</fontSize>
+            <horizontalAlignment>${carAlign}</horizontalAlignment>
             <color>${white}</color>
             <opacity>${sysYearsOpacity}</opacity>
             <zIndex>60</zIndex>
         </text>
         <text name="carCount">
-            <pos>${sysCountPosCarousel}</pos>
-            <size>0.5 0.044444</size>
+            <pos>${carTextX} ${carCountY}</pos>
+            <size>${scNameW} 0.044444</size>
             <systemdata>gamecountGames</systemdata>
             <fontPath>${fontLight}</fontPath>
             <fontSize>${fs28}</fontSize>
+            <horizontalAlignment>${carAlign}</horizontalAlignment>
             <color>${white}</color>
             <zIndex>60</zIndex>
         </text>
+        <!-- Help: Menu, Select, Choose, Random. One bar from the left margin (centred on 4:3 / 1:1). -->
+        <helpsystem name="help">
+            <origin>${sysHelpOrigin}</origin>
+            <pos>${sysHelpPos}</pos>
+            <entries>start, a, up/down, left/right, thumbstickclick</entries>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>view</scope>
+        </helpsystem>
     </view>
 </theme>

@@ -1,6 +1,8 @@
 <!-- Game carousel: full-screen immersive background; boxes resting on the floor at y 672
      (same floor as the system carousel),
      focused 528 px, others 384 px, gap 48; name, rating, date under the focused box.
+     16:9: focused box at x 360, text left-aligned. 4:3 / 1:1: focused box centred, text centred,
+     favourite / completed badges on the focused box's top-right corner (geo-*.xml).
      Box fallback here is cover, then 3D box, then the game name as text (ES-DE allows
      only two image types on a carousel). -->
 <theme>
@@ -21,11 +23,11 @@
             <imageFit>contain</imageFit>
             <imageInterpolation>linear</imageInterpolation>
             <imageCornerRadius>0.004167</imageCornerRadius>
-            <itemSize>0.2 0.355556</itemSize>
+            <itemSize>${carItemSize}</itemSize>
             <itemScale>1.375</itemScale>
-            <maxItemCount>4.444444</maxItemCount>
-            <selectedItemMargins>0.0375 0.0375</selectedItemMargins>
-            <horizontalOffset>-0.175</horizontalOffset>
+            <maxItemCount>${carMaxItems}</maxItemCount>
+            <selectedItemMargins>${carSelMargins}</selectedItemMargins>
+            <horizontalOffset>${carOffset}</horizontalOffset>
             <itemVerticalAlignment>bottom</itemVerticalAlignment>
             <itemStacking>centered</itemStacking>
             <unfocusedItemOpacity>1</unfocusedItemOpacity>
@@ -40,34 +42,37 @@
             <systemNameSuffix>true</systemNameSuffix>
             <zIndex>50</zIndex>
         </carousel>
-        <!-- Favourite / completed marks sit just left of the game name, like the list's star,
-             so they stay put while the boxes slide. Plain glyphs, no circle. -->
+        <!-- Favourite / completed marks. 16:9: just left of the game name, like the list's star,
+             so they stay put while the boxes slide (plain glyphs, no circle). 4:3 / 1:1: the name is
+             centred, so they sit on the focused box's top-right corner, 16 px in (per-system data). -->
         <badges name="badges">
-            <origin>1 0.5</origin>
-            <pos>0.18125 0.688889</pos>
-            <size>0.0375 0.03</size>
+            <origin>${gcBadgeOrigin}</origin>
+            <pos>${gcBadgePos}</pos>
+            <size>${gcBadgeSize}</size>
             <horizontalAlignment>right</horizontalAlignment>
             <direction>row</direction>
             <lines>1</lines>
             <itemsPerLine>2</itemsPerLine>
-            <itemMargin>0.004167 -1</itemMargin>
+            <itemMargin>${gcBadgeMargin}</itemMargin>
             <slots>favorite, completed</slots>
-            <customBadgeIcon badge="favorite">./icons/glyph-favorite.svg</customBadgeIcon>
-            <customBadgeIcon badge="completed">./icons/glyph-completed.svg</customBadgeIcon>
+            <customBadgeIcon badge="favorite">${gcBadgeFav}</customBadgeIcon>
+            <customBadgeIcon badge="completed">${gcBadgeDone}</customBadgeIcon>
             <interpolation>linear</interpolation>
             <zIndex>60</zIndex>
         </badges>
         <text name="gameName">
-            <pos>0.1875 0.666667</pos>
-            <size>0.625 0.044444</size>
+            <pos>${carTextX} ${carNameY}</pos>
+            <size>${gcNameW} ${carNameH}</size>
             <metadata>name</metadata>
             <fontPath>${fontMedium}</fontPath>
-            <fontSize>${fs36}</fontSize>
+            <fontSize>${fsName}</fontSize>
+            <horizontalAlignment>${carAlign}</horizontalAlignment>
             <color>${white}</color>
             <zIndex>60</zIndex>
         </text>
         <rating name="rating">
-            <pos>0.1875 0.725926</pos>
+            <origin>${gcRatingOrigin}</origin>
+            <pos>${gcRatingX} ${gcRatingY}</pos>
             <size>0 0.02963</size>
             <filledPath>./icons/rating-filled.svg</filledPath>
             <unfilledPath>./icons/rating-unfilled.svg</unfilledPath>
@@ -77,8 +82,8 @@
         </rating>
         <image name="iconDate">
             <origin>0 0.5</origin>
-            <pos>0.1875 0.777778</pos>
-            <size>0.0125 0.022222</size>
+            <pos>${gcIconDateX} ${gcIconDateY}</pos>
+            <size>${iconSize}</size>
             <path>./icons/icon-release-date.svg</path>
             <color>${white45}</color>
             <interpolation>linear</interpolation>
@@ -86,8 +91,8 @@
             <zIndex>60</zIndex>
         </image>
         <datetime name="releaseDate">
-            <pos>0.2125 0.755556</pos>
-            <size>0.3 0.044444</size>
+            <pos>${gcDateX} ${carRow3Y}</pos>
+            <size>${gcDateW} 0.044444</size>
             <metadata>releasedate</metadata>
             <format>%Y-%m-%d</format>
             <defaultValue>–</defaultValue>
@@ -96,5 +101,31 @@
             <color>${white60}</color>
             <zIndex>60</zIndex>
         </datetime>
+        <!-- Help. 16:9: one bar with all eight prompts from the left margin. 4:3 / 1:1: centred,
+             one row or two (geo-*.xml). -->
+        <helpsystem name="helpA">
+            <origin>${gcHelpAOrigin}</origin>
+            <pos>${gcHelpAPos}</pos>
+            <entries>${gcHelpAEntries}</entries>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>view</scope>
+        </helpsystem>
+        <helpsystem name="helpB">
+            <origin>${gcHelpBOrigin}</origin>
+            <pos>${gcHelpBPos}</pos>
+            <entries>x, y, left/right, thumbstickclick</entries>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>${gcHelpBScope}</scope>
+        </helpsystem>
     </view>
 </theme>

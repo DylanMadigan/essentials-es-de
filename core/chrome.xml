@@ -1,0 +1,49 @@
+<!-- Clock, system status and the menu help prompts. Positions come from geo-*.xml.
+     The help bars for the system and game views are defined with each layout (scope "view"). -->
+<theme>
+    <view name="system, gamelist">
+        <!-- Clock at the left margin, status icons right-aligned to the right margin (whatever the
+             user has switched on packs to the right) -->
+        <clock name="clock">
+            <origin>0 0.5</origin>
+            <pos>${clockPos}</pos>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <horizontalAlignment>left</horizontalAlignment>
+            <color>${white55}</color>
+            <format>%H:%M</format>
+            <scope>shared</scope>
+        </clock>
+        <systemstatus name="status">
+            <origin>1 0.5</origin>
+            <pos>${statusPos}</pos>
+            <height>${statusHeight}</height>
+            <entries>all</entries>
+            <entrySpacing>0.008333</entrySpacing>
+            <fontPath>${fontMedium}</fontPath>
+            <textRelativeScale>0.85</textRelativeScale>
+            <color>${white55}</color>
+            <customIcon icon="icon_bluetooth">./icons/icon-bluetooth.svg</customIcon>
+            <customIcon icon="icon_wifi">./icons/icon-wifi.svg</customIcon>
+            <customIcon icon="icon_cellular">./icons/icon-cellular.svg</customIcon>
+            <customIcon icon="icon_battery_charging">./icons/icon-battery-charging.svg</customIcon>
+            <customIcon icon="icon_battery_full">./icons/icon-battery-full.svg</customIcon>
+            <customIcon icon="icon_battery_high">./icons/icon-battery-high.svg</customIcon>
+            <customIcon icon="icon_battery_medium">./icons/icon-battery-medium.svg</customIcon>
+            <customIcon icon="icon_battery_low">./icons/icon-battery-low.svg</customIcon>
+            <scope>shared</scope>
+        </systemstatus>
+        <!-- Menus (including the virtual keyboard): every prompt the menu offers, 48 px up from the edge -->
+        <helpsystem name="helpMenu">
+            <origin>${menuHelpOrigin}</origin>
+            <pos>${menuHelpPos}</pos>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>menu</scope>
+        </helpsystem>
+    </view>
+</theme>

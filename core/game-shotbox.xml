@@ -1,10 +1,11 @@
-<!-- Screenshot + Box: screenshot (becomes video) 768x576 top-right; box contained in
-     552x576 anchored bottom-left at (888, 960); rating + date column bottom-right. -->
+<!-- Screenshot + Box. 16:9: screenshot (becomes video) 768x576 top-right; box contained in
+     552x576 anchored bottom-left at (888, 960); rating + date column bottom-right.
+     Narrower screens stack it: screenshot, rating, date, then the box below (geo-*.xml). -->
 <theme>
     <view name="gamelist">
         <video name="screenshot">
-            <pos>0.5375 0.111111</pos>
-            <size>0.4 0.533333</size>
+            <pos>${sbShotPos}</pos>
+            <size>${sbShotSize}</size>
             <imageType>screenshot, titlescreen</imageType>
             <delay>2</delay>
             <fadeInType>transparent</fadeInType>
@@ -13,9 +14,9 @@
             <zIndex>30</zIndex>
         </video>
         <image name="box">
-            <origin>0 1</origin>
-            <pos>0.4625 0.888889</pos>
-            <maxSize>0.2875 0.533333</maxSize>
+            <origin>${sbBoxOrigin}</origin>
+            <pos>${sbBoxPos}</pos>
+            <maxSize>${sbBoxMax}</maxSize>
             <imageType>cover, 3dbox, physicalmedia</imageType>
             <cornerRadius>0.004167</cornerRadius>
             <interpolation>linear</interpolation>
@@ -23,15 +24,15 @@
             <zIndex>31</zIndex>
         </image>
         <badges name="badges">
-            <pos>0.929167 0.125926</pos>
+            <pos>${sbBadgePos}</pos>
         </badges>
         <rating name="rating">
-            <pos>0.775 0.807407</pos>
+            <pos>${sbRatingPos}</pos>
         </rating>
         <image name="iconDate">
             <origin>0 0.5</origin>
-            <pos>0.775 0.866667</pos>
-            <size>0.0125 0.022222</size>
+            <pos>${sbIconDatePos}</pos>
+            <size>${iconSize}</size>
             <path>./icons/icon-release-date.svg</path>
             <color>${white45}</color>
             <interpolation>linear</interpolation>
@@ -39,8 +40,8 @@
             <zIndex>40</zIndex>
         </image>
         <datetime name="releaseDate">
-            <pos>0.8 0.844444</pos>
-            <size>0.1375 0.044444</size>
+            <pos>${sbDatePos}</pos>
+            <size>${sbDateSize}</size>
             <metadata>releasedate</metadata>
             <format>%Y-%m-%d</format>
             <defaultValue>–</defaultValue>

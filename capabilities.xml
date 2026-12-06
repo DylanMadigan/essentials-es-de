@@ -2,13 +2,20 @@
 <themeCapabilities>
     <themeName>Essentials</themeName>
 
-    <!-- Built for the AYN Odin 2 Portal (1920x1080). 16:9 only for now. -->
+    <!-- Built for the AYN Odin 2 Portal (1920x1080, 16:9). 4:3 and 1:1 screens get the list at half
+         the width and centred carousels. ES-DE picks the closest ratio automatically, or set it in
+         UI Settings > Theme aspect ratio. -->
     <aspectRatio>16:9</aspectRatio>
+    <aspectRatio>4:3</aspectRatio>
+    <aspectRatio>1:1</aspectRatio>
 
-    <!-- Font sizes. "small" is the size the layouts were designed at. -->
+    <!-- Font sizes: x-small 0.8x, small 1x (the size the layouts were drawn at), medium 1.2x,
+         large 1.5x, x-large 2x for system and game titles only (everything else stays at large). -->
+    <fontSize>x-small</fontSize>
     <fontSize>small</fontSize>
     <fontSize>medium</fontSize>
     <fontSize>large</fontSize>
+    <fontSize>x-large</fontSize>
 
     <!-- Transitions. Both profiles are applied per variant through "Automatic",
          so they are not listed separately in the menu. -->

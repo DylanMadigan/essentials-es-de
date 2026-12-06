@@ -1,4 +1,4 @@
-<!-- System view pieces shared by List and Focus: colour field, random media, info line.
+<!-- System view pieces shared by List and Focus: colour field, random media, info line, help bar.
      Positions are set in sys-list.xml / sys-focus.xml. -->
 <theme>
     <view name="system">
@@ -45,5 +45,18 @@
             <color>${white}</color>
             <zIndex>7</zIndex>
         </text>
+        <!-- Help: Menu, Select, Choose, Random. List: one bar from the left margin (centred on 4:3 / 1:1). -->
+        <helpsystem name="help">
+            <origin>${sysHelpOrigin}</origin>
+            <pos>${sysHelpPos}</pos>
+            <entries>start, a, up/down, left/right, thumbstickclick</entries>
+            <fontPath>${fontMedium}</fontPath>
+            <fontSize>${fs20}</fontSize>
+            <textColor>${white55}</textColor>
+            <iconColor>${white55}</iconColor>
+            <entrySpacing>${helpSpacing}</entrySpacing>
+            <iconTextSpacing>${helpIconSpacing}</iconTextSpacing>
+            <scope>view</scope>
+        </helpsystem>
     </view>
 </theme>
